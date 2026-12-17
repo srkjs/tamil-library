@@ -1,0 +1,4224 @@
+{
+  "books": [
+    {
+      "id": "772a3626f533",
+      "title": "Anbe Aaruyire",
+      "author": "Indumathi",
+      "fileName": "Anbe Aaruyire By Indumathi.pdf",
+      "relativePath": "Indumathi/Anbe Aaruyire By Indumathi.pdf",
+      "coverUrl": "./covers/772a3626f533.jpg",
+      "sizeBytes": 6386386,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "a9edfaf3c934",
+      "title": "Antharathil Oru Oonjal",
+      "author": "Indumathi",
+      "fileName": "Antharathil Oru Oonjal By Indumathi.pdf",
+      "relativePath": "Indumathi/Antharathil Oru Oonjal By Indumathi.pdf",
+      "coverUrl": "./covers/a9edfaf3c934.jpg",
+      "sizeBytes": 16919851,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "0de006f568e5",
+      "title": "Ashoka Vanam",
+      "author": "Indumathi",
+      "fileName": "Ashoka Vanam By Indumathi.pdf",
+      "relativePath": "Indumathi/Ashoka Vanam By Indumathi.pdf",
+      "coverUrl": "./covers/0de006f568e5.jpg",
+      "sizeBytes": 9990604,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "15ce3be7b7b0",
+      "title": "Bharathi Kannamma",
+      "author": "Indumathi",
+      "fileName": "Bharathi Kannamma By Indumathi.pdf",
+      "relativePath": "Indumathi/Bharathi Kannamma By Indumathi.pdf",
+      "coverUrl": "./covers/15ce3be7b7b0.jpg",
+      "sizeBytes": 3025810,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "f480d3e5d703",
+      "title": "Boomikku Vandha Suriyankal",
+      "author": "Indumathi",
+      "fileName": "Boomikku Vandha Suriyankal By Indumathi.pdf",
+      "relativePath": "Indumathi/Boomikku Vandha Suriyankal By Indumathi.pdf",
+      "coverUrl": "./covers/f480d3e5d703.jpg",
+      "sizeBytes": 7520650,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "b40bb3eee12a",
+      "title": "En Eppadi",
+      "author": "Indumathi",
+      "fileName": "En Eppadi By Indumathi.pdf",
+      "relativePath": "Indumathi/En Eppadi By Indumathi.pdf",
+      "coverUrl": "./covers/b40bb3eee12a.jpg",
+      "sizeBytes": 4829764,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "290c2c7eab15",
+      "title": "En Veettu Roja Un Veettu Jannalil",
+      "author": "Indumathi",
+      "fileName": "En Veettu Roja Un Veettu Jannalil By Indumathi.pdf",
+      "relativePath": "Indumathi/En Veettu Roja Un Veettu Jannalil By Indumathi.pdf",
+      "coverUrl": "./covers/290c2c7eab15.jpg",
+      "sizeBytes": 11999680,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "47cffa893867",
+      "title": "Geethamadi Nee Enakku",
+      "author": "Indumathi",
+      "fileName": "Geethamadi Nee Enakku By Indumathi.pdf",
+      "relativePath": "Indumathi/Geethamadi Nee Enakku By Indumathi.pdf",
+      "coverUrl": "./covers/47cffa893867.jpg",
+      "sizeBytes": 6086230,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "f72d380396a5",
+      "title": "Indru Puthithai Piranthom",
+      "author": "Indumathi",
+      "fileName": "Indru Puthithai Piranthom By Indumathi.pdf",
+      "relativePath": "Indumathi/Indru Puthithai Piranthom By Indumathi.pdf",
+      "coverUrl": "./covers/f72d380396a5.jpg",
+      "sizeBytes": 10557008,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "1abe395aa009",
+      "title": "Kan Simittum Minminigal",
+      "author": "Indumathi",
+      "fileName": "Kan Simittum Minminigal By Indumathi.pdf",
+      "relativePath": "Indumathi/Kan Simittum Minminigal By Indumathi.pdf",
+      "coverUrl": "./covers/1abe395aa009.jpg",
+      "sizeBytes": 7943497,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "3847cc020dbe",
+      "title": "Kathal Poyein",
+      "author": "Indumathi",
+      "fileName": "Kathal Poyein By Indumathi.pdf",
+      "relativePath": "Indumathi/Kathal Poyein By Indumathi.pdf",
+      "coverUrl": "./covers/3847cc020dbe.jpg",
+      "sizeBytes": 17429820,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ffe9c2cf73e5",
+      "title": "Love Love",
+      "author": "Indumathi",
+      "fileName": "Love Love By Indumathi.pdf",
+      "relativePath": "Indumathi/Love Love By Indumathi.pdf",
+      "coverUrl": "./covers/ffe9c2cf73e5.jpg",
+      "sizeBytes": 967632,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "2b81cd8c54ea",
+      "title": "Malargalile Aval Malligai",
+      "author": "Indumathi",
+      "fileName": "Malargalile Aval Malligai By Indumathi.pdf",
+      "relativePath": "Indumathi/Malargalile Aval Malligai By Indumathi.pdf",
+      "coverUrl": "./covers/2b81cd8c54ea.jpg",
+      "sizeBytes": 16728655,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "337d902a689b",
+      "title": "Manal Veedugal",
+      "author": "Indumathi",
+      "fileName": "Manal Veedugal By Indumathi.pdf",
+      "relativePath": "Indumathi/Manal Veedugal By Indumathi.pdf",
+      "coverUrl": "./covers/337d902a689b.jpg",
+      "sizeBytes": 6183522,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "b87e0012ee25",
+      "title": "Ninaive Illaiyaa Nithyaa",
+      "author": "Indumathi",
+      "fileName": "Ninaive Illaiyaa Nithyaa By Indumathi.pdf",
+      "relativePath": "Indumathi/Ninaive Illaiyaa Nithyaa By Indumathi.pdf",
+      "coverUrl": "./covers/b87e0012ee25.jpg",
+      "sizeBytes": 7077490,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "9afb6344eb66",
+      "title": "Nizhalgal Sudhuvathilai",
+      "author": "Indumathi",
+      "fileName": "Nizhalgal Sudhuvathilai By Indumathi.pdf",
+      "relativePath": "Indumathi/Nizhalgal Sudhuvathilai By Indumathi.pdf",
+      "coverUrl": "./covers/9afb6344eb66.jpg",
+      "sizeBytes": 5220759,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "592750a4f48c",
+      "title": "Odum Megangale",
+      "author": "Indumathi",
+      "fileName": "Odum Megangale By Indumathi.pdf",
+      "relativePath": "Indumathi/Odum Megangale By Indumathi.pdf",
+      "coverUrl": "./covers/592750a4f48c.jpg",
+      "sizeBytes": 4235361,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "98e06cf0389d",
+      "title": "Oru Nimidam Thaa",
+      "author": "Indumathi",
+      "fileName": "Oru Nimidam Thaa By Indumathi.pdf",
+      "relativePath": "Indumathi/Oru Nimidam Thaa By Indumathi.pdf",
+      "coverUrl": "./covers/98e06cf0389d.jpg",
+      "sizeBytes": 5996327,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "cc0fe524dda9",
+      "title": "Pagal Naera Nilaa",
+      "author": "Indumathi",
+      "fileName": "Pagal Naera Nilaa By Indumathi.pdf",
+      "relativePath": "Indumathi/Pagal Naera Nilaa By Indumathi.pdf",
+      "coverUrl": "./covers/cc0fe524dda9.jpg",
+      "sizeBytes": 12773380,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "f7b3c61f8a3a",
+      "title": "Parappatharku Mun Konjam",
+      "author": "Indumathi",
+      "fileName": "Parappatharku Mun Konjam By Indumathi.pdf",
+      "relativePath": "Indumathi/Parappatharku Mun Konjam By Indumathi.pdf",
+      "coverUrl": "./covers/f7b3c61f8a3a.jpg",
+      "sizeBytes": 1957849,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "d1b70fcb0aa2",
+      "title": "Penmaiyin Niram Venmai",
+      "author": "Indumathi",
+      "fileName": "Penmaiyin Niram Venmai By Indumathi.pdf",
+      "relativePath": "Indumathi/Penmaiyin Niram Venmai By Indumathi.pdf",
+      "coverUrl": "./covers/d1b70fcb0aa2.jpg",
+      "sizeBytes": 9472129,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "722122b1767a",
+      "title": "Tharaiyil Irangum Vimanangal",
+      "author": "Indumathi",
+      "fileName": "Tharaiyil Irangum Vimanangal By Indumathi.pdf",
+      "relativePath": "Indumathi/Tharaiyil Irangum Vimanangal By Indumathi.pdf",
+      "coverUrl": "./covers/722122b1767a.jpg",
+      "sizeBytes": 4905634,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ab1df2faacbc",
+      "title": "Thoduvana Manithargal",
+      "author": "Indumathi",
+      "fileName": "Thoduvana Manithargal By Indumathi.pdf",
+      "relativePath": "Indumathi/Thoduvana Manithargal By Indumathi.pdf",
+      "coverUrl": "./covers/ab1df2faacbc.jpg",
+      "sizeBytes": 19118567,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "feaf7223c698",
+      "title": "Thoondil Meengal",
+      "author": "Indumathi",
+      "fileName": "Thoondil Meengal By Indumathi.pdf",
+      "relativePath": "Indumathi/Thoondil Meengal By Indumathi.pdf",
+      "coverUrl": "./covers/feaf7223c698.jpg",
+      "sizeBytes": 3623295,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "87830ea5141c",
+      "title": "Thoondil Puzhukkal",
+      "author": "Indumathi",
+      "fileName": "Thoondil Puzhukkal By Indumathi.pdf",
+      "relativePath": "Indumathi/Thoondil Puzhukkal By Indumathi.pdf",
+      "coverUrl": "./covers/87830ea5141c.jpg",
+      "sizeBytes": 914122,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "8ffc2431ca0d",
+      "title": "Thottu Vidum Thooram",
+      "author": "Indumathi",
+      "fileName": "Thottu Vidum Thooram By Indumathi.pdf",
+      "relativePath": "Indumathi/Thottu Vidum Thooram By Indumathi.pdf",
+      "coverUrl": "./covers/8ffc2431ca0d.jpg",
+      "sizeBytes": 8127481,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "c131891efc26",
+      "title": "Veenaiyadi Nee Enakku",
+      "author": "Indumathi",
+      "fileName": "Veenaiyadi Nee Enakku By Indumathi.pdf",
+      "relativePath": "Indumathi/Veenaiyadi Nee Enakku By Indumathi.pdf",
+      "coverUrl": "./covers/c131891efc26.jpg",
+      "sizeBytes": 29723688,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "a66dd537e000",
+      "title": "Veenaiyil Urangum Raahangal",
+      "author": "Indumathi",
+      "fileName": "Veenaiyil Urangum Raahangal By Indumathi.pdf",
+      "relativePath": "Indumathi/Veenaiyil Urangum Raahangal By Indumathi.pdf",
+      "coverUrl": "./covers/a66dd537e000.jpg",
+      "sizeBytes": 2541511,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "9b446a5e28ba",
+      "title": "Viralkalai Meetum Veenai",
+      "author": "Indumathi",
+      "fileName": "Viralkalai Meetum Veenai By Indumathi.pdf",
+      "relativePath": "Indumathi/Viralkalai Meetum Veenai By Indumathi.pdf",
+      "coverUrl": "./covers/9b446a5e28ba.jpg",
+      "sizeBytes": 5039148,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "ffd56cdee147",
+      "title": "Viralodu Veenai",
+      "author": "Indumathi",
+      "fileName": "Viralodu Veenai By Indumathi.pdf",
+      "relativePath": "Indumathi/Viralodu Veenai By Indumathi.pdf",
+      "coverUrl": "./covers/ffd56cdee147.jpg",
+      "sizeBytes": 7116235,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "f5a6bb465f23",
+      "title": "Yaar",
+      "author": "Indumathi",
+      "fileName": "Yaar By Indumathi.pdf",
+      "relativePath": "Indumathi/Yaar By Indumathi.pdf",
+      "coverUrl": "./covers/f5a6bb465f23.jpg",
+      "sizeBytes": 3234360,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "06ae9a5e2c83",
+      "title": "Yaen Eppadi",
+      "author": "Indumathi",
+      "fileName": "Yaen Eppadi By Indumathi.pdf",
+      "relativePath": "Indumathi/Yaen Eppadi By Indumathi.pdf",
+      "coverUrl": "./covers/06ae9a5e2c83.jpg",
+      "sizeBytes": 8707578,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "717a98dab61f",
+      "title": "Adutha Veedu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Adutha Veedu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Adutha Veedu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/717a98dab61f.jpg",
+      "sizeBytes": 41893738,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "c5c2a1a5f392",
+      "title": "Anaikka Oru Karam Vendum",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Anaikka Oru Karam Vendum By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Anaikka Oru Karam Vendum By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/c5c2a1a5f392.jpg",
+      "sizeBytes": 17873822,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "57516d01f284",
+      "title": "Anjana Purinthu Kondaal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Anjana Purinthu Kondaal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Anjana Purinthu Kondaal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/57516d01f284.jpg",
+      "sizeBytes": 16772585,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "2751973b8614",
+      "title": "Anthilkaala Mogam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Anthilkaala Mogam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Anthilkaala Mogam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/2751973b8614.jpg",
+      "sizeBytes": 48341215,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "6c5e37a323f3",
+      "title": "Asoka Maram Pookkavillai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Asoka Maram Pookkavillai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Asoka Maram Pookkavillai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/6c5e37a323f3.jpg",
+      "sizeBytes": 2681061,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "5e55ee186dec",
+      "title": "Atthai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Atthai By lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Atthai By lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/5e55ee186dec.jpg",
+      "sizeBytes": 21397516,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "77e270d22781",
+      "title": "Aval Oru Thendral",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Aval Oru Thendral By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Aval Oru Thendral By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/77e270d22781.jpg",
+      "sizeBytes": 16234727,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "9771dcc1c965",
+      "title": "Aval Thayagiral",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Aval Thayagiral By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Aval Thayagiral By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/9771dcc1c965.jpg",
+      "sizeBytes": 8884412,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "f45e1516ffd6",
+      "title": "Aval Vethantham",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Aval Vethantham By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Aval Vethantham By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f45e1516ffd6.jpg",
+      "sizeBytes": 3331253,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "ccf0e1e46522",
+      "title": "Avalukkendru Oru Idam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Avalukkendru Oru Idam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Avalukkendru Oru Idam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/ccf0e1e46522.jpg",
+      "sizeBytes": 16116453,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "5c0660d2e683",
+      "title": "Azhagin Aaradhanai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Azhagin Aaradhanai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Azhagin Aaradhanai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/5c0660d2e683.jpg",
+      "sizeBytes": 17113499,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "6769138749a2",
+      "title": "Azhagu Ennum Deivam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Azhagu Ennum Deivam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Azhagu Ennum Deivam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/6769138749a2.jpg",
+      "sizeBytes": 16398815,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "d7a9722c0d7e",
+      "title": "Bhavani",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Bhavani By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Bhavani By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/d7a9722c0d7e.jpg",
+      "sizeBytes": 15707997,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "ee42386f7df0",
+      "title": "Chithi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Chithi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Chithi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/ee42386f7df0.jpg",
+      "sizeBytes": 3488236,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "e8a5789788d8",
+      "title": "Devakiyin Kanavan",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Devakiyin Kanavan By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Devakiyin Kanavan By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/e8a5789788d8.jpg",
+      "sizeBytes": 3102295,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "e9ee391e2dc2",
+      "title": "En Manaivi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "En Manaivi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/En Manaivi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/e9ee391e2dc2.jpg",
+      "sizeBytes": 17757233,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "0f17cb255f10",
+      "title": "En Veedu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "En Veedu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/En Veedu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/0f17cb255f10.jpg",
+      "sizeBytes": 13944112,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "80379e35da96",
+      "title": "Engey Aval",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Engey Aval By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Engey Aval By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/80379e35da96.jpg",
+      "sizeBytes": 8554244,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "ea4298d98450",
+      "title": "Gangaiyum Vanthaal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Gangaiyum Vanthaal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Gangaiyum Vanthaal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/ea4298d98450.jpg",
+      "sizeBytes": 40503045,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "762dabfec957",
+      "title": "Idho Oru Idayam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Idho Oru Idayam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Idho Oru Idayam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/762dabfec957.jpg",
+      "sizeBytes": 32454692,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "737ecd54770d",
+      "title": "Indrum Naalaium",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Indrum Naalaium By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Indrum Naalaium By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/737ecd54770d.jpg",
+      "sizeBytes": 24374357,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "dfdfb4b779d1",
+      "title": "Iniya Unarve Ennai Kollathe",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Iniya Unarve Ennai Kollathe By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Iniya Unarve Ennai Kollathe By Lakshmi.pdf",
+      "coverUrl": "./covers/dfdfb4b779d1.jpg",
+      "sizeBytes": 105997740,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "4d09ffdbcf08",
+      "title": "Irandaavathu Amma",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Irandaavathu Amma By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Irandaavathu Amma By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/4d09ffdbcf08.jpg",
+      "sizeBytes": 25720135,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "1b4409bbfac6",
+      "title": "Irandavathu Malar",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Irandavathu Malar By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Irandavathu Malar By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/1b4409bbfac6.jpg",
+      "sizeBytes": 41955478,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "f6bb653fa0a9",
+      "title": "Iruluil Tholaindha Unmai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Iruluil Tholaindha Unmai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Iruluil Tholaindha Unmai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f6bb653fa0a9.jpg",
+      "sizeBytes": 10797950,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "cbdba8e59c1b",
+      "title": "Iyanthathu Yaar",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Iyanthathu Yaar By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Iyanthathu Yaar By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/cbdba8e59c1b.jpg",
+      "sizeBytes": 5035506,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "08da027520e2",
+      "title": "Kaaliyin Kanngall",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kaaliyin Kanngall By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kaaliyin Kanngall By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/08da027520e2.jpg",
+      "sizeBytes": 14591563,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "3d082518cf0f",
+      "title": "Kadantha Varuzham",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kadantha Varuzham By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kadantha Varuzham By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/3d082518cf0f.jpg",
+      "sizeBytes": 4712446,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "052768879ccc",
+      "title": "Kadhal Enum Puyal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kadhal Enum Puyal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kadhal Enum Puyal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/052768879ccc.jpg",
+      "sizeBytes": 32540340,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "9e7457960e90",
+      "title": "Kai Mariyapothu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kai Mariyapothu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kai Mariyapothu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/9e7457960e90.jpg",
+      "sizeBytes": 31265155,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "800b79906606",
+      "title": "Kanavan Amaivathellam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kanavan Amaivathellam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kanavan Amaivathellam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/800b79906606.jpg",
+      "sizeBytes": 15498611,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "e4e2fce5d5db",
+      "title": "Kashmiraa Kathi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kashmiraa Kathi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kashmiraa Kathi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/e4e2fce5d5db.jpg",
+      "sizeBytes": 13200690,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "57b7f56acc0a",
+      "title": "Kathal Kathal Kathal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kathal Kathal Kathal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kathal Kathal Kathal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/57b7f56acc0a.jpg",
+      "sizeBytes": 1780847,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "6d960fafb356",
+      "title": "Kathavu Thiranthaal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kathavu Thiranthaal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kathavu Thiranthaal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/6d960fafb356.jpg",
+      "sizeBytes": 18785441,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "9410dd08f651",
+      "title": "Kazhuthil Vizhuntha Maalai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kazhuthil Vizhuntha Maalai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kazhuthil Vizhuntha Maalai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/9410dd08f651.jpg",
+      "sizeBytes": 6863290,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "bb8fc3cb4bce",
+      "title": "Kodai Megangal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kodai Megangal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kodai Megangal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/bb8fc3cb4bce.jpg",
+      "sizeBytes": 12556952,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "722d76a60e60",
+      "title": "Koondukku Veliye",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Koondukku Veliye By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Koondukku Veliye By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/722d76a60e60.jpg",
+      "sizeBytes": 6907838,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "698f54dfc356",
+      "title": "Koondukulley Oru Pachai Kili",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Koondukulley Oru Pachai Kili By lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Koondukulley Oru Pachai Kili By lakshmi.pdf",
+      "coverUrl": "./covers/698f54dfc356.jpg",
+      "sizeBytes": 9559796,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "5e850dbd910b",
+      "title": "Kuyanthaikkaga",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Kuyanthaikkaga By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Kuyanthaikkaga By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/5e850dbd910b.jpg",
+      "sizeBytes": 2679041,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "368d68f8e694",
+      "title": "Latchiyavaathi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Latchiyavaathi By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Latchiyavaathi By Lakshmi.pdf",
+      "coverUrl": "./covers/368d68f8e694.jpg",
+      "sizeBytes": 30278489,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "c1c83ef05d88",
+      "title": "Manam Oru Ranga Rattinam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Manam Oru Ranga Rattinam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Manam Oru Ranga Rattinam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/c1c83ef05d88.jpg",
+      "sizeBytes": 6122255,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "945b85d61c91",
+      "title": "Mangalaavin Kanavan",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Mangalaavin Kanavan By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Mangalaavin Kanavan By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/945b85d61c91.jpg",
+      "sizeBytes": 17305144,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "c9970fb6575b",
+      "title": "Mannum Pennum",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Mannum Pennum By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Mannum Pennum By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/c9970fb6575b.jpg",
+      "sizeBytes": 3682649,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "9ebed42563a8",
+      "title": "Maragatham",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Maragatham By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Maragatham By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/9ebed42563a8.jpg",
+      "sizeBytes": 8037702,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "d748bf29c640",
+      "title": "Marubadiyuma",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Marubadiyuma By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Marubadiyuma By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/d748bf29c640.jpg",
+      "sizeBytes": 14070225,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "7d6719bccccd",
+      "title": "Marumagal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Marumagal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Marumagal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/7d6719bccccd.jpg",
+      "sizeBytes": 7322670,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "11afe80cd217",
+      "title": "Meendum Oru Seethai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Meendum Oru Seethai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Meendum Oru Seethai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/11afe80cd217.jpg",
+      "sizeBytes": 11846314,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "f95fb4817d70",
+      "title": "Meendum Pen Manam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Meendum Pen Manam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Meendum Pen Manam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f95fb4817d70.jpg",
+      "sizeBytes": 32722774,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "2483d7263c9f",
+      "title": "Mithila Vilas",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Mithila Vilas By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Mithila Vilas By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/2483d7263c9f.jpg",
+      "sizeBytes": 15402682,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "88f6382a5179",
+      "title": "Mohathirai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Mohathirai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Mohathirai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/88f6382a5179.jpg",
+      "sizeBytes": 3487407,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "4d565847d7d3",
+      "title": "Mudhal Vaguppu Ticket",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Mudhal Vaguppu Ticket By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Mudhal Vaguppu Ticket By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/4d565847d7d3.jpg",
+      "sizeBytes": 3617435,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "36445dc9455a",
+      "title": "Murugan Sirithan",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Murugan Sirithan By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Murugan Sirithan By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/36445dc9455a.jpg",
+      "sizeBytes": 22619649,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "e00537bdd833",
+      "title": "Nalla Kaalam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Nalla Kaalam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Nalla Kaalam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/e00537bdd833.jpg",
+      "sizeBytes": 3829888,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "b5b21a71bca5",
+      "title": "Nallathor Veenai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Nallathor Veenai By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Nallathor Veenai By Lakshmi.pdf",
+      "coverUrl": "./covers/b5b21a71bca5.jpg",
+      "sizeBytes": 133156046,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "9602cbd4c1b1",
+      "title": "Nalliravil Oru Rayil Nilayathil",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Nalliravil Oru Rayil Nilayathil By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Nalliravil Oru Rayil Nilayathil By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/9602cbd4c1b1.jpg",
+      "sizeBytes": 4640142,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "b657a6dc263c",
+      "title": "Nathimulam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Nathimulam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Nathimulam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/b657a6dc263c.jpg",
+      "sizeBytes": 5192572,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "6b017ed2b51f",
+      "title": "Needhikku Kaigall Neelam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Needhikku Kaigall Neelam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Needhikku Kaigall Neelam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/6b017ed2b51f.jpg",
+      "sizeBytes": 10356209,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "fd16244aa317",
+      "title": "Nigazhntha Kathaigal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Nigazhntha Kathaigal By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Nigazhntha Kathaigal By Lakshmi.pdf",
+      "coverUrl": "./covers/fd16244aa317.jpg",
+      "sizeBytes": 39358909,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "9ddec3384839",
+      "title": "Nirka Neram Illai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Nirka Neram Illai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Nirka Neram Illai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/9ddec3384839.jpg",
+      "sizeBytes": 15918329,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "f5f601dddb66",
+      "title": "Niyayangal Marumpothu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Niyayangal Marumpothu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Niyayangal Marumpothu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f5f601dddb66.jpg",
+      "sizeBytes": 4086978,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "66bc34ef57c0",
+      "title": "Oondrukol",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Oondrukol By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Oondrukol By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/66bc34ef57c0.jpg",
+      "sizeBytes": 10427963,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "ab900cb153d7",
+      "title": "Oru Sivappu Pachiaakirathu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Oru Sivappu Pachiaakirathu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Oru Sivappu Pachiaakirathu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/ab900cb153d7.jpg",
+      "sizeBytes": 36197725,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "27bfed7c18d9",
+      "title": "Otrai Natchathiram",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Otrai Natchathiram By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Otrai Natchathiram By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/27bfed7c18d9.jpg",
+      "sizeBytes": 11186668,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "fc6c83a0ff13",
+      "title": "Paanjali Sapatham",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Paanjali Sapatham By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Paanjali Sapatham By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/fc6c83a0ff13.jpg",
+      "sizeBytes": 3560512,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "8a69448ed13e",
+      "title": "Pannaiyaaar Magall",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Pannaiyaaar Magall By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Pannaiyaaar Magall By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/8a69448ed13e.jpg",
+      "sizeBytes": 23282584,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "ec81c6fcbc92",
+      "title": "Pavalamalli",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Pavalamalli By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Pavalamalli By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/ec81c6fcbc92.jpg",
+      "sizeBytes": 15782231,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "42e5b2f6c79b",
+      "title": "Pen manam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Pen manam By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Pen manam By Lakshmi.pdf",
+      "coverUrl": "./covers/42e5b2f6c79b.jpg",
+      "sizeBytes": 39071615,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "5b4a0f6ab4b7",
+      "title": "Peyar Solla Maattaen",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Peyar Solla Maattaen By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Peyar Solla Maattaen By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/5b4a0f6ab4b7.jpg",
+      "sizeBytes": 4973169,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "62724362a898",
+      "title": "Pookkuzhi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Pookkuzhi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Pookkuzhi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/62724362a898.jpg",
+      "sizeBytes": 18281620,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "38ea3b6ce49e",
+      "title": "Puliyin Pasi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Puliyin Pasi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Puliyin Pasi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/38ea3b6ce49e.jpg",
+      "sizeBytes": 45054068,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "7e0b85fe9363",
+      "title": "Ranjithathin Sanjalam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Ranjithathin Sanjalam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Ranjithathin Sanjalam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/7e0b85fe9363.jpg",
+      "sizeBytes": 3905947,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "463daaa13cb8",
+      "title": "Rathavin Thirumanam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Rathavin Thirumanam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Rathavin Thirumanam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/463daaa13cb8.jpg",
+      "sizeBytes": 20911844,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "29ca1e25f1ef",
+      "title": "Roja Vairam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Roja Vairam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Roja Vairam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/29ca1e25f1ef.jpg",
+      "sizeBytes": 15551619,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "7ca38e91f602",
+      "title": "Sitthappavin Soththu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Sitthappavin Soththu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Sitthappavin Soththu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/7ca38e91f602.jpg",
+      "sizeBytes": 3790456,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "1a9ef965c09d",
+      "title": "Sorkathin Kadhavukal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Sorkathin Kadhavukal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Sorkathin Kadhavukal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/1a9ef965c09d.jpg",
+      "sizeBytes": 13649256,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "d01c10d0ac5d",
+      "title": "Srimathi Mythili",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Srimathi Mythili By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Srimathi Mythili By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/d01c10d0ac5d.jpg",
+      "sizeBytes": 26684110,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "f5e342c4ebb3",
+      "title": "Suriyakantham",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Suriyakantham By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Suriyakantham By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f5e342c4ebb3.jpg",
+      "sizeBytes": 51551511,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "fb1d732e29c8",
+      "title": "Susilavin Theermaanam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Susilavin Theermaanam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Susilavin Theermaanam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/fb1d732e29c8.jpg",
+      "sizeBytes": 4169333,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "49e582a0c035",
+      "title": "Thedikonde Irupen",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Thedikonde Irupen By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Thedikonde Irupen By Lakshmi.pdf",
+      "coverUrl": "./covers/49e582a0c035.jpg",
+      "sizeBytes": 43095941,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "91415e191fe0",
+      "title": "Thunai Thedum Pothu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Thunai Thedum Pothu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Thunai Thedum Pothu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/91415e191fe0.jpg",
+      "sizeBytes": 22656595,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "8f274fb49588",
+      "title": "Urimai Urangukirathu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Urimai Urangukirathu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Urimai Urangukirathu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/8f274fb49588.jpg",
+      "sizeBytes": 9989875,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "f5041272a34e",
+      "title": "Uyirae Odi Vaa",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Uyirae Odi Vaa By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Uyirae Odi Vaa By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f5041272a34e.jpg",
+      "sizeBytes": 9382184,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "f83991c5b16c",
+      "title": "Vaazha Ninaithaal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Vaazha Ninaithaal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Vaazha Ninaithaal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/f83991c5b16c.jpg",
+      "sizeBytes": 17817178,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "bad602302bc8",
+      "title": "Vadakke Oru Sandhippu",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Vadakke Oru Sandhippu By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Vadakke Oru Sandhippu By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/bad602302bc8.jpg",
+      "sizeBytes": 35243669,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "6a8299162ad3",
+      "title": "Vaira Mookuthi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Vaira Mookuthi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Vaira Mookuthi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/6a8299162ad3.jpg",
+      "sizeBytes": 19205573,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "27302ccebfde",
+      "title": "Vasanthakala Megam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Vasanthakala Megam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Vasanthakala Megam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/27302ccebfde.jpg",
+      "sizeBytes": 6906753,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "91d5d777afc7",
+      "title": "Veerathevan Kottai",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Veerathevan Kottai By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Veerathevan Kottai By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/91d5d777afc7.jpg",
+      "sizeBytes": 13201981,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "18695a161685",
+      "title": "Velichathai Thedi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Velichathai Thedi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Velichathai Thedi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/18695a161685.jpg",
+      "sizeBytes": 46772603,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "14566aa7ef98",
+      "title": "Vilvandi",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Vilvandi By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Vilvandi By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/14566aa7ef98.jpg",
+      "sizeBytes": 5700455,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "43e5cc5d313b",
+      "title": "Visithira Pengal",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Visithira Pengal By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Visithira Pengal By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/43e5cc5d313b.jpg",
+      "sizeBytes": 3063815,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "2330c74efddb",
+      "title": "Yellai Kaliyin Kopam",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "Yellai Kaliyin Kopam By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/Yellai Kaliyin Kopam By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/2330c74efddb.jpg",
+      "sizeBytes": 4608504,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "c1886e9d8050",
+      "title": "அவனும் ராமன்தான்",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "அவனும் ராமன்தான் By Lakshmi Thiripurasundari.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/அவனும் ராமன்தான் By Lakshmi Thiripurasundari.pdf",
+      "coverUrl": "./covers/c1886e9d8050.jpg",
+      "sizeBytes": 43843579,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "2c53fbbe29eb",
+      "title": "உயர்வு & மோகனா மோகனா",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "உயர்வு & மோகனா மோகனா By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/உயர்வு & மோகனா மோகனா By Lakshmi.pdf",
+      "coverUrl": "./covers/2c53fbbe29eb.jpg",
+      "sizeBytes": 9016322,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ffef542261d7",
+      "title": "சித்தப்பாவின் சொத்து",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "சித்தப்பாவின் சொத்து By lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/சித்தப்பாவின் சொத்து By lakshmi.pdf",
+      "coverUrl": "./covers/ffef542261d7.jpg",
+      "sizeBytes": 3790456,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "4c848da50cf9",
+      "title": "நியாயங்கள் மாறும்போது",
+      "author": "Lakshmi Thiripurasundari",
+      "fileName": "நியாயங்கள் மாறும்போது By Lakshmi.pdf",
+      "relativePath": "Lakshmi Thiripurasundari/நியாயங்கள் மாறும்போது By Lakshmi.pdf",
+      "coverUrl": "./covers/4c848da50cf9.jpg",
+      "sizeBytes": 4086978,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "9fef249a6bd4",
+      "title": "Aagayathil Aarambam",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Aagayathil Aarambam By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Aagayathil Aarambam By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/9fef249a6bd4.jpg",
+      "sizeBytes": 10950200,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "d76a3f91cb4e",
+      "title": "Adam Eval",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Adam Eval By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Adam Eval By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/d76a3f91cb4e.jpg",
+      "sizeBytes": 22856996,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "a8197e85dd32",
+      "title": "Arambathil Appadithan Paatukottai Prabakar",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Arambathil Appadithan Paatukottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Arambathil Appadithan Paatukottai Prabakar.pdf",
+      "coverUrl": "./covers/a8197e85dd32.jpg",
+      "sizeBytes": 1152319,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "eb4baa979be6",
+      "title": "Ariyum Paruvam",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Ariyum Paruvam By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Ariyum Paruvam By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/eb4baa979be6.jpg",
+      "sizeBytes": 13651632,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "f12f647409e9",
+      "title": "Azhaikathey Varamattal",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Azhaikathey Varamattal By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Azhaikathey Varamattal By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/f12f647409e9.jpg",
+      "sizeBytes": 5879227,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "8d52ce2e8ed7",
+      "title": "Bathil Thaa Bharath",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Bathil Thaa Bharath By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Bathil Thaa Bharath By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/8d52ce2e8ed7.jpg",
+      "sizeBytes": 3278556,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "255b4465d675",
+      "title": "Bharath Irukka Bayamen",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Bharath Irukka Bayamen By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Bharath Irukka Bayamen By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/255b4465d675.jpg",
+      "sizeBytes": 32612668,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "5a47e4f01228",
+      "title": "Brindavanamum Nondha Kumaranum",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Brindavanamum Nondha Kumaranum By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Brindavanamum Nondha Kumaranum By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/5a47e4f01228.jpg",
+      "sizeBytes": 8108508,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "5d3c09b56df3",
+      "title": "En Devathai Engey",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "En Devathai Engey By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/En Devathai Engey By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/5d3c09b56df3.jpg",
+      "sizeBytes": 3932611,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "923490b434a9",
+      "title": "En Devathai Sonnal",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "En Devathai Sonnal By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/En Devathai Sonnal By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/923490b434a9.jpg",
+      "sizeBytes": 7009483,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "5282cb7c860f",
+      "title": "En Kanne Yen Kanne",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "En Kanne Yen Kanne By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/En Kanne Yen Kanne By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/5282cb7c860f.jpg",
+      "sizeBytes": 5385096,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "242f935d778e",
+      "title": "Endraal Aval",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Endraal Aval By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Endraal Aval By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/242f935d778e.jpg",
+      "sizeBytes": 28945153,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "c652e3db9a03",
+      "title": "Ennai Kaanavillai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Ennai Kaanavillai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Ennai Kaanavillai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c652e3db9a03.jpg",
+      "sizeBytes": 39006202,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "a4bf88e22781",
+      "title": "Idhu Bharath Utharavu",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Idhu Bharath Utharavu By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Idhu Bharath Utharavu By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/a4bf88e22781.jpg",
+      "sizeBytes": 5709614,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "bea2ad7a69ee",
+      "title": "Idhu Indiya Padai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Idhu Indiya Padai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Idhu Indiya Padai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/bea2ad7a69ee.jpg",
+      "sizeBytes": 7087842,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "7d6f770bf96f",
+      "title": "Indiya Neram 2 AM",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Indiya Neram 2 AM By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Indiya Neram 2 AM By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/7d6f770bf96f.jpg",
+      "sizeBytes": 31729945,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "2ea16003b5b8",
+      "title": "Ini Porupadhillai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Ini Porupadhillai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Ini Porupadhillai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/2ea16003b5b8.jpg",
+      "sizeBytes": 5205907,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "103f693b3eab",
+      "title": "Irandam Kadhal Yutham",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Irandam Kadhal Yutham By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Irandam Kadhal Yutham By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/103f693b3eab.jpg",
+      "sizeBytes": 3199187,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "c60762829ff2",
+      "title": "Iranthavan Sirippu",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Iranthavan Sirippu By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Iranthavan Sirippu By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c60762829ff2.jpg",
+      "sizeBytes": 3520918,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "c886c274a3d1",
+      "title": "Iruthiyil Velvom",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Iruthiyil Velvom By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Iruthiyil Velvom By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c886c274a3d1.jpg",
+      "sizeBytes": 6012334,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "8f8b141e1239",
+      "title": "Jeippathu Neeya Naana",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Jeippathu Neeya Naana By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Jeippathu Neeya Naana By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/8f8b141e1239.jpg",
+      "sizeBytes": 5158171,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "3fa21f7d4581",
+      "title": "Kaadhal Mudichu",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kaadhal Mudichu By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kaadhal Mudichu By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/3fa21f7d4581.jpg",
+      "sizeBytes": 4341859,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "53ed9a76ca5c",
+      "title": "Kadaisi Aayutham",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kadaisi Aayutham By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kadaisi Aayutham By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/53ed9a76ca5c.jpg",
+      "sizeBytes": 6931625,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "f11787c5906c",
+      "title": "KadavulIrnadha Dhinam",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "KadavulIrnadha Dhinam By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/KadavulIrnadha Dhinam By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/f11787c5906c.jpg",
+      "sizeBytes": 5624410,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "9e79b3b1735a",
+      "title": "Kanavu Devathai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kanavu Devathai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kanavu Devathai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/9e79b3b1735a.jpg",
+      "sizeBytes": 40413950,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "9aac849cda6b",
+      "title": "Kanavu Karaiyum Neram",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kanavu Karaiyum Neram By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kanavu Karaiyum Neram By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/9aac849cda6b.jpg",
+      "sizeBytes": 13661861,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "ccdae517b156",
+      "title": "Kandupidiyungal",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kandupidiyungal By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kandupidiyungal By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/ccdae517b156.jpg",
+      "sizeBytes": 34425935,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "c23d8cb7db15",
+      "title": "Kitch Endroru Hero",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kitch Endroru Hero By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kitch Endroru Hero By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c23d8cb7db15.jpg",
+      "sizeBytes": 365202,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "705d1bc87742",
+      "title": "Kutram Melum Kutram",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Kutram Melum Kutram by Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Kutram Melum Kutram by Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/705d1bc87742.jpg",
+      "sizeBytes": 18776518,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "430750f04bd1",
+      "title": "Makeup Punnagai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Makeup Punnagai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Makeup Punnagai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/430750f04bd1.jpg",
+      "sizeBytes": 71903452,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "5fb05d11326b",
+      "title": "Manasukkul Naan Unnai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Manasukkul Naan Unnai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Manasukkul Naan Unnai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/5fb05d11326b.jpg",
+      "sizeBytes": 3351891,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "f8f7e9020292",
+      "title": "Manmathan Vanthanadi",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Manmathan Vanthanadi.pdf",
+      "relativePath": "Pattukkottai Prabakar/Manmathan Vanthanadi.pdf",
+      "coverUrl": "./covers/f8f7e9020292.jpg",
+      "sizeBytes": 33283245,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "813562d3e61d",
+      "title": "Meendum Arambikalam",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Meendum Arambikalam By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Meendum Arambikalam By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/813562d3e61d.jpg",
+      "sizeBytes": 3884506,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "a2d7dd6210e4",
+      "title": "Meendum Thodarum",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Meendum Thodarum By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Meendum Thodarum By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/a2d7dd6210e4.jpg",
+      "sizeBytes": 7455903,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "02e53ad71f8c",
+      "title": "Naan Malarodu Thaniyaga",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Naan Malarodu Thaniyaga By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Naan Malarodu Thaniyaga By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/02e53ad71f8c.jpg",
+      "sizeBytes": 20272818,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "61f696a0834a",
+      "title": "Nambathe Nanbane",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Nambathe Nanbane By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Nambathe Nanbane By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/61f696a0834a.jpg",
+      "sizeBytes": 6359688,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "03e5cd6d3fd4",
+      "title": "Neeyum Oru Indian",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Neeyum Oru Indian By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Neeyum Oru Indian By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/03e5cd6d3fd4.jpg",
+      "sizeBytes": 11631369,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "22cd3fb72d4a",
+      "title": "Netru Varai Thozhi",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Netru Varai Thozhi By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Netru Varai Thozhi By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/22cd3fb72d4a.jpg",
+      "sizeBytes": 3841028,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "bc7a34d92929",
+      "title": "Odathae Thurathathe",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Odathae Thurathathe By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Odathae Thurathathe By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/bc7a34d92929.jpg",
+      "sizeBytes": 3604031,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "c9a033a3f2ba",
+      "title": "Oor Urangum Velai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Oor Urangum Velai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Oor Urangum Velai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c9a033a3f2ba.jpg",
+      "sizeBytes": 6549452,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "1fab885ba612",
+      "title": "Ora Oru Sakchi",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Ora Oru Sakchi By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Ora Oru Sakchi By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/1fab885ba612.jpg",
+      "sizeBytes": 3828121,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ad4510f5523f",
+      "title": "Oru Coffee Kudikalama",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Oru Coffee Kudikalama By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Oru Coffee Kudikalama By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/ad4510f5523f.jpg",
+      "sizeBytes": 281548,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "c89a61b2e584",
+      "title": "Oru Nijam Oru Nizhal",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Oru Nijam Oru Nizhal By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Oru Nijam Oru Nizhal By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c89a61b2e584.jpg",
+      "sizeBytes": 4442024,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "0ae2511908e9",
+      "title": "Panthaya Thudippu",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Panthaya Thudippu By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Panthaya Thudippu By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/0ae2511908e9.jpg",
+      "sizeBytes": 4743368,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "1b8b1a82600c",
+      "title": "Pinniravil Nadhiarugil",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Pinniravil Nadhiarugil By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Pinniravil Nadhiarugil By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/1b8b1a82600c.jpg",
+      "sizeBytes": 5784829,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "11f5df2c8a39",
+      "title": "Piragu Naan Varuven",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Piragu Naan Varuven By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Piragu Naan Varuven By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/11f5df2c8a39.jpg",
+      "sizeBytes": 5002541,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "440cf6f7aede",
+      "title": "Poo Pookkum Oosai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Poo Pookkum Oosai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Poo Pookkum Oosai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/440cf6f7aede.jpg",
+      "sizeBytes": 24566468,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "b35df4ddcb63",
+      "title": "Priyangaludan Naane",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Priyangaludan Naane By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Priyangaludan Naane By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/b35df4ddcb63.jpg",
+      "sizeBytes": 42940292,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "5a192fcb0bde",
+      "title": "Punnagai Sei Thozhi",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Punnagai Sei Thozhi By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Punnagai Sei Thozhi By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/5a192fcb0bde.jpg",
+      "sizeBytes": 4447661,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "866a9b4e2c69",
+      "title": "Puthir Pootha Nandhavanam",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Puthir Pootha Nandhavanam By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Puthir Pootha Nandhavanam By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/866a9b4e2c69.jpg",
+      "sizeBytes": 13190047,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "fcab67278715",
+      "title": "Rummy and Joker",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Rummy and Joker By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Rummy and Joker By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/fcab67278715.jpg",
+      "sizeBytes": 62017968,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "1e6ac586f8b8",
+      "title": "Sabaash Suseela",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Sabaash Suseela By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Sabaash Suseela By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/1e6ac586f8b8.jpg",
+      "sizeBytes": 5609567,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "e13911cca570",
+      "title": "Sollathe Sei",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Sollathe Sei By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Sollathe Sei By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/e13911cca570.jpg",
+      "sizeBytes": 33017003,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "2dbb9e5c19b9",
+      "title": "Thalayanai Yutham",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Thalayanai Yutham By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Thalayanai Yutham By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/2dbb9e5c19b9.jpg",
+      "sizeBytes": 8577560,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "e6435d145aca",
+      "title": "Thotravan Theerpu",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Thotravan Theerpu By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Thotravan Theerpu By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/e6435d145aca.jpg",
+      "sizeBytes": 8758314,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "3887647c61a2",
+      "title": "Thurogam Indru Thodakkam",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Thurogam Indru Thodakkam By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Thurogam Indru Thodakkam By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/3887647c61a2.jpg",
+      "sizeBytes": 15692901,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "4ac52b67519b",
+      "title": "Uyirvarai Inithaval",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Uyirvarai Inithaval By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Uyirvarai Inithaval By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/4ac52b67519b.jpg",
+      "sizeBytes": 4910476,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "b9f5d4d8e38f",
+      "title": "Vaanavil Vibaritham",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Vaanavil Vibaritham.pdf",
+      "relativePath": "Pattukkottai Prabakar/Vaanavil Vibaritham.pdf",
+      "coverUrl": "./covers/b9f5d4d8e38f.jpg",
+      "sizeBytes": 33857120,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "f049f5d1baa1",
+      "title": "Valiya ilaai Boomiyil Patrukottai Prabakar",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Valiya ilaai Boomiyil Patrukottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Valiya ilaai Boomiyil Patrukottai Prabakar.pdf",
+      "coverUrl": "./covers/f049f5d1baa1.jpg",
+      "sizeBytes": 1650505,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "730ac13a5eb9",
+      "title": "Vetri Kodu",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Vetri Kodu By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Vetri Kodu By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/730ac13a5eb9.jpg",
+      "sizeBytes": 3405987,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "c96e93f6fb39",
+      "title": "Vettai",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Vettai By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Vettai By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/c96e93f6fb39.jpg",
+      "sizeBytes": 1113700,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "e049c5f60ce7",
+      "title": "Vettai Paatukottai Prabakar",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Vettai Paatukottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Vettai Paatukottai Prabakar.pdf",
+      "coverUrl": "./covers/e049c5f60ce7.jpg",
+      "sizeBytes": 1113700,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "600c1889cd78",
+      "title": "Villan Engira Kadhanayagan",
+      "author": "Pattukkottai Prabakar",
+      "fileName": "Villan Engira Kadhanayagan By Pattukkottai Prabakar.pdf",
+      "relativePath": "Pattukkottai Prabakar/Villan Engira Kadhanayagan By Pattukkottai Prabakar.pdf",
+      "coverUrl": "./covers/600c1889cd78.jpg",
+      "sizeBytes": 1027248,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "ca8ce88a5b96",
+      "title": "Adimaiyin Kaadhal",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Adimaiyin Kaadhal by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Adimaiyin Kaadhal by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/ca8ce88a5b96.jpg",
+      "sizeBytes": 15624326,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "c57c5777af48",
+      "title": "Ankal Sevvay Penkal Velli",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Ankal Sevvay Penkal Velli by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Ankal Sevvay Penkal Velli by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/c57c5777af48.jpg",
+      "sizeBytes": 9824675,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "b70dd834e1b5",
+      "title": "Azhaipithazh",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Azhaipithazh by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Azhaipithazh by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/b70dd834e1b5.jpg",
+      "sizeBytes": 20551881,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "77e876597283",
+      "title": "Chinna Kamala",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Chinna Kamala by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Chinna Kamala by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/77e876597283.jpg",
+      "sizeBytes": 4769556,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "1a430b3bb297",
+      "title": "Crime",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Crime by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Crime by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/1a430b3bb297.jpg",
+      "sizeBytes": 13440716,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "90b2153abe67",
+      "title": "Dharmankal Sirikkindrana",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Dharmankal Sirikkindrana by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Dharmankal Sirikkindrana by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/90b2153abe67.jpg",
+      "sizeBytes": 3396402,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "ee0be2b51299",
+      "title": "Ghost",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Ghost by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Ghost by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/ee0be2b51299.jpg",
+      "sizeBytes": 18949488,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "0a1d42a63abe",
+      "title": "Hema Hema Hema",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Hema Hema Hema by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Hema Hema Hema by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/0a1d42a63abe.jpg",
+      "sizeBytes": 21438062,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "9e0ae62168d7",
+      "title": "Jaithukonde Iruppen",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Jaithukonde Iruppen by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Jaithukonde Iruppen by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/9e0ae62168d7.jpg",
+      "sizeBytes": 2017617,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "65adbbb3f448",
+      "title": "Jennifer",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Jennifer by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Jennifer by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/65adbbb3f448.jpg",
+      "sizeBytes": 41866640,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "5ebc9ccbc12a",
+      "title": "Kanna Pinna Kathaigal",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Kanna Pinna Kathaigal by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Kanna Pinna Kathaigal by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/5ebc9ccbc12a.jpg",
+      "sizeBytes": 8003873,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "6f86532a946b",
+      "title": "Kayillatha Bommai",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Kayillatha Bommai by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Kayillatha Bommai by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/6f86532a946b.jpg",
+      "sizeBytes": 13951164,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "d4ba46d21cad",
+      "title": "Kudumba Kathaigal",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Kudumba Kathaigal by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Kudumba Kathaigal by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/d4ba46d21cad.jpg",
+      "sizeBytes": 15492239,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "97881273903c",
+      "title": "Marupadiyum Devaki",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Marupadiyum Devaki by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Marupadiyum Devaki by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/97881273903c.jpg",
+      "sizeBytes": 27255913,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "fc7662591f14",
+      "title": "Moovirendu Ezhu",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Moovirendu Ezhu by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Moovirendu Ezhu by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/fc7662591f14.jpg",
+      "sizeBytes": 16920302,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "d993704df475",
+      "title": "Muthal Mottu",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Muthal Mottu by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Muthal Mottu by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/d993704df475.jpg",
+      "sizeBytes": 12245767,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "83a2bd652603",
+      "title": "Naan Krishna Devarayan 1",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Naan Krishna Devarayan 1 by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Naan Krishna Devarayan 1 by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/83a2bd652603.jpg",
+      "sizeBytes": 31934236,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "089a5643d4e9",
+      "title": "Naan Krishna Devarayan 2",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Naan Krishna Devarayan 2 by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Naan Krishna Devarayan 2 by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/089a5643d4e9.jpg",
+      "sizeBytes": 31492763,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "9362a7c7c9de",
+      "title": "Olivatharkku Idamillai-1",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Olivatharkku Idamillai-1 by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Olivatharkku Idamillai-1 by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/9362a7c7c9de.jpg",
+      "sizeBytes": 18162065,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "dbd41d15965f",
+      "title": "Olivatharkku Idamillai-2",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Olivatharkku Idamillai-2 by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Olivatharkku Idamillai-2 by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/dbd41d15965f.jpg",
+      "sizeBytes": 24871394,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "9253ce8a77b8",
+      "title": "Oru Tharkolai Nadakka Pogirathu",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Oru Tharkolai Nadakka Pogirathu by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Oru Tharkolai Nadakka Pogirathu by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/9253ce8a77b8.jpg",
+      "sizeBytes": 29752544,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "5d51e6ce9408",
+      "title": "Padagu Veedu",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Padagu Veedu by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Padagu Veedu by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/5d51e6ce9408.jpg",
+      "sizeBytes": 18166649,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "0f4dcd41e724",
+      "title": "Pattampoochi",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Pattampoochi by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Pattampoochi by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/0f4dcd41e724.jpg",
+      "sizeBytes": 25227129,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "28c659ee6f5a",
+      "title": "Pei Pen Pathiri",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Pei Pen Pathiri by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Pei Pen Pathiri by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/28c659ee6f5a.jpg",
+      "sizeBytes": 13320892,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "87e1523622e9",
+      "title": "Professor Mithra",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Professor Mithra by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Professor Mithra by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/87e1523622e9.jpg",
+      "sizeBytes": 18804641,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "ef414d205dff",
+      "title": "Raathiri Varum",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Raathiri Varum by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Raathiri Varum by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/ef414d205dff.jpg",
+      "sizeBytes": 102930914,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "7b08742720d0",
+      "title": "Rashi",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Rashi by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Rashi by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/7b08742720d0.jpg",
+      "sizeBytes": 11546089,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "76e07c690a75",
+      "title": "Tharagai",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Tharagai by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Tharagai by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/76e07c690a75.jpg",
+      "sizeBytes": 29759142,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "5199e564d52f",
+      "title": "Twist Kathaigal",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Twist Kathaigal by Ra Ki Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Twist Kathaigal by Ra Ki Rangarajan.pdf",
+      "coverUrl": "./covers/5199e564d52f.jpg",
+      "sizeBytes": 22788421,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "075dad47ae70",
+      "title": "Ullean Amma",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Ullean Amma by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Ullean Amma by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/075dad47ae70.jpg",
+      "sizeBytes": 7945171,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "d552d4dbcdb3",
+      "title": "Vaalin Mutham",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Vaalin Mutham by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Vaalin Mutham by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/d552d4dbcdb3.jpg",
+      "sizeBytes": 16316852,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "755354c3aa3c",
+      "title": "Vayasu 17",
+      "author": "Ra. Ki. Rangarajan",
+      "fileName": "Vayasu 17 by Ra. Ki. Rangarajan.pdf",
+      "relativePath": "Ra. Ki. Rangarajan/Vayasu 17 by Ra. Ki. Rangarajan.pdf",
+      "coverUrl": "./covers/755354c3aa3c.jpg",
+      "sizeBytes": 17536145,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "c10f5672251b",
+      "title": "Aasai Aasai Aasai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Aasai Aasai Aasai.pdf",
+      "relativePath": "Ramanichandran Novel/Aasai Aasai Aasai.pdf",
+      "coverUrl": "./covers/c10f5672251b.jpg",
+      "sizeBytes": 13618853,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "ca42be3fea15",
+      "title": "Adivaazhai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Adivaazhai.pdf",
+      "relativePath": "Ramanichandran Novel/Adivaazhai.pdf",
+      "coverUrl": "./covers/ca42be3fea15.jpg",
+      "sizeBytes": 35233695,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "1a9d7ee286f7",
+      "title": "Amudham Vilaiyum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Amudham Vilaiyum.pdf",
+      "relativePath": "Ramanichandran Novel/Amudham Vilaiyum.pdf",
+      "coverUrl": "./covers/1a9d7ee286f7.jpg",
+      "sizeBytes": 26817778,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "65d1d7e80a5e",
+      "title": "Anbin Thanmai Arintha Pinne",
+      "author": "Ramanichandran Novel",
+      "fileName": "Anbin Thanmai Arintha Pinne.pdf",
+      "relativePath": "Ramanichandran Novel/Anbin Thanmai Arintha Pinne.pdf",
+      "coverUrl": "./covers/65d1d7e80a5e.jpg",
+      "sizeBytes": 25011906,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "c3b28bef3bee",
+      "title": "Anbu Manam Mariyathen",
+      "author": "Ramanichandran Novel",
+      "fileName": "Anbu Manam Mariyathen.pdf",
+      "relativePath": "Ramanichandran Novel/Anbu Manam Mariyathen.pdf",
+      "coverUrl": "./covers/c3b28bef3bee.jpg",
+      "sizeBytes": 24035272,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "f2b54bcde320",
+      "title": "Atharkoru Neram Undu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Atharkoru Neram Undu.pdf",
+      "relativePath": "Ramanichandran Novel/Atharkoru Neram Undu.pdf",
+      "coverUrl": "./covers/f2b54bcde320.jpg",
+      "sizeBytes": 20849640,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "9cf9a4b5acce",
+      "title": "Aval Enge Piranthirukindraalo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Aval Enge Piranthirukindraalo.pdf",
+      "relativePath": "Ramanichandran Novel/Aval Enge Piranthirukindraalo.pdf",
+      "coverUrl": "./covers/9cf9a4b5acce.jpg",
+      "sizeBytes": 16399354,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "3b847319c70c",
+      "title": "Avanum Avalum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Avanum Avalum.pdf",
+      "relativePath": "Ramanichandran Novel/Avanum Avalum.pdf",
+      "coverUrl": "./covers/3b847319c70c.jpg",
+      "sizeBytes": 19636371,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "6005b6a2ae07",
+      "title": "Banumathi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Banumathi.pdf",
+      "relativePath": "Ramanichandran Novel/Banumathi.pdf",
+      "coverUrl": "./covers/6005b6a2ae07.jpg",
+      "sizeBytes": 7131003,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "19a5e2181d43",
+      "title": "Chandhini",
+      "author": "Ramanichandran Novel",
+      "fileName": "Chandhini.pdf",
+      "relativePath": "Ramanichandran Novel/Chandhini.pdf",
+      "coverUrl": "./covers/19a5e2181d43.jpg",
+      "sizeBytes": 11708087,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "572e5511e4ad",
+      "title": "Devi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Devi.pdf",
+      "relativePath": "Ramanichandran Novel/Devi.pdf",
+      "coverUrl": "./covers/572e5511e4ad.jpg",
+      "sizeBytes": 25132560,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "76ed41555d99",
+      "title": "Ellam Unakkagha",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ellam Unakkagha.pdf",
+      "relativePath": "Ramanichandran Novel/Ellam Unakkagha.pdf",
+      "coverUrl": "./covers/76ed41555d99.jpg",
+      "sizeBytes": 15558094,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "02e79f111273",
+      "title": "Ellorukkum Aasai Undu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ellorukkum Aasai Undu.pdf",
+      "relativePath": "Ramanichandran Novel/Ellorukkum Aasai Undu.pdf",
+      "coverUrl": "./covers/02e79f111273.jpg",
+      "sizeBytes": 8828730,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "bc246676987b",
+      "title": "En Uyire Kannamma",
+      "author": "Ramanichandran Novel",
+      "fileName": "En Uyire Kannamma.pdf",
+      "relativePath": "Ramanichandran Novel/En Uyire Kannamma.pdf",
+      "coverUrl": "./covers/bc246676987b.jpg",
+      "sizeBytes": 8934470,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "6232c196c18b",
+      "title": "Enakkagave-Nee",
+      "author": "Ramanichandran Novel",
+      "fileName": "Enakkagave-Nee.pdf",
+      "relativePath": "Ramanichandran Novel/Enakkagave-Nee.pdf",
+      "coverUrl": "./covers/6232c196c18b.jpg",
+      "sizeBytes": 16476719,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "4aff2bcc40e7",
+      "title": "Endrendrum Unnoduthan",
+      "author": "Ramanichandran Novel",
+      "fileName": "Endrendrum Unnoduthan.pdf",
+      "relativePath": "Ramanichandran Novel/Endrendrum Unnoduthan.pdf",
+      "coverUrl": "./covers/4aff2bcc40e7.jpg",
+      "sizeBytes": 38505588,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "95338c80cb89",
+      "title": "Enn Kannin Paavaiyandro",
+      "author": "Ramanichandran Novel",
+      "fileName": "Enn Kannin Paavaiyandro.pdf",
+      "relativePath": "Ramanichandran Novel/Enn Kannin Paavaiyandro.pdf",
+      "coverUrl": "./covers/95338c80cb89.jpg",
+      "sizeBytes": 21347989,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "b3cf2824ef68",
+      "title": "Enna Enna Asaigalo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Enna Enna Asaigalo.pdf",
+      "relativePath": "Ramanichandran Novel/Enna Enna Asaigalo.pdf",
+      "coverUrl": "./covers/b3cf2824ef68.jpg",
+      "sizeBytes": 19465256,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "2cdf44ad4fad",
+      "title": "Ennai Yaarendru Enni",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ennai Yaarendru Enni.pdf",
+      "relativePath": "Ramanichandran Novel/Ennai Yaarendru Enni.pdf",
+      "coverUrl": "./covers/2cdf44ad4fad.jpg",
+      "sizeBytes": 18100542,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "0ea49fae893a",
+      "title": "Ennavale Kadhal Enbathu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ennavale Kadhal Enbathu.pdf",
+      "relativePath": "Ramanichandran Novel/Ennavale Kadhal Enbathu.pdf",
+      "coverUrl": "./covers/0ea49fae893a.jpg",
+      "sizeBytes": 14681492,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "690649c426f2",
+      "title": "Enthan Uyir Kadhaliye",
+      "author": "Ramanichandran Novel",
+      "fileName": "Enthan Uyir Kadhaliye By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Enthan Uyir Kadhaliye By Ramanichandran.pdf",
+      "coverUrl": "./covers/690649c426f2.jpg",
+      "sizeBytes": 1781476,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "c3bbddee8e9e",
+      "title": "Idaiveli Athigamillai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Idaiveli Athigamillai.pdf",
+      "relativePath": "Ramanichandran Novel/Idaiveli Athigamillai.pdf",
+      "coverUrl": "./covers/c3bbddee8e9e.jpg",
+      "sizeBytes": 8581586,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ea4ea2bcde60",
+      "title": "Ini Ellame Neeyallavo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ini Ellame Neeyallavo.pdf",
+      "relativePath": "Ramanichandran Novel/Ini Ellame Neeyallavo.pdf",
+      "coverUrl": "./covers/ea4ea2bcde60.jpg",
+      "sizeBytes": 446306,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "c779688fc497",
+      "title": "Ini Varum Udhayam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ini Varum Udhayam.pdf",
+      "relativePath": "Ramanichandran Novel/Ini Varum Udhayam.pdf",
+      "coverUrl": "./covers/c779688fc497.jpg",
+      "sizeBytes": 12807220,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "592ffd8652a3",
+      "title": "Intha Manam Enthan Sontham",
+      "author": "Ramanichandran Novel",
+      "fileName": "Intha Manam Enthan Sontham.pdf",
+      "relativePath": "Ramanichandran Novel/Intha Manam Enthan Sontham.pdf",
+      "coverUrl": "./covers/592ffd8652a3.jpg",
+      "sizeBytes": 21393333,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "67d2b1a0853d",
+      "title": "Iraivan Kodutha Varam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Iraivan Kodutha Varam.pdf",
+      "relativePath": "Ramanichandran Novel/Iraivan Kodutha Varam.pdf",
+      "coverUrl": "./covers/67d2b1a0853d.jpg",
+      "sizeBytes": 27326174,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "0bda731df6c6",
+      "title": "Ival Oru Puthukavithai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ival Oru Puthukavithai by Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Ival Oru Puthukavithai by Ramanichandran.pdf",
+      "coverUrl": "./covers/0bda731df6c6.jpg",
+      "sizeBytes": 1726869,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "b8043d55930f",
+      "title": "Kaakum Imai Naanunakku",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kaakum Imai Naanunakku By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Kaakum Imai Naanunakku By Ramanichandran.pdf",
+      "coverUrl": "./covers/b8043d55930f.jpg",
+      "sizeBytes": 1707398,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "ba29ca71dc77",
+      "title": "Kaatru Veliyidai Kannamma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kaatru Veliyidai Kannamma By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Kaatru Veliyidai Kannamma By Ramanichandran.pdf",
+      "coverUrl": "./covers/ba29ca71dc77.jpg",
+      "sizeBytes": 2263984,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ee70dc0a9d34",
+      "title": "Kadhal Kondathu Manadhu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kadhal Kondathu Manadhu.pdf",
+      "relativePath": "Ramanichandran Novel/Kadhal Kondathu Manadhu.pdf",
+      "coverUrl": "./covers/ee70dc0a9d34.jpg",
+      "sizeBytes": 16159554,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "60a95340e380",
+      "title": "Kadhal Oruvanai Kaipidithen",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kadhal Oruvanai Kaipidithen.pdf",
+      "relativePath": "Ramanichandran Novel/Kadhal Oruvanai Kaipidithen.pdf",
+      "coverUrl": "./covers/60a95340e380.jpg",
+      "sizeBytes": 12668558,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "17fa129e0b1e",
+      "title": "Kadhalenum Solaiyile",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kadhalenum Solaiyile.pdf",
+      "relativePath": "Ramanichandran Novel/Kadhalenum Solaiyile.pdf",
+      "coverUrl": "./covers/17fa129e0b1e.jpg",
+      "sizeBytes": 27461953,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "25a275a0b918",
+      "title": "Kanavu Meipada Vendum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kanavu Meipada Vendum.pdf",
+      "relativePath": "Ramanichandran Novel/Kanavu Meipada Vendum.pdf",
+      "coverUrl": "./covers/25a275a0b918.jpg",
+      "sizeBytes": 14007736,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "3448466ac3c1",
+      "title": "Kandukondaen Kaadhalai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kandukondaen Kaadhalai.pdf",
+      "relativePath": "Ramanichandran Novel/Kandukondaen Kaadhalai.pdf",
+      "coverUrl": "./covers/3448466ac3c1.jpg",
+      "sizeBytes": 23401511,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "188a76d036fe",
+      "title": "Kannal Partha VelaiI",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kannal Partha VelaiI.pdf",
+      "relativePath": "Ramanichandran Novel/Kannal Partha VelaiI.pdf",
+      "coverUrl": "./covers/188a76d036fe.jpg",
+      "sizeBytes": 15270906,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "52717608d1a6",
+      "title": "Kannethire Thondrinaal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kannethire Thondrinaal.pdf",
+      "relativePath": "Ramanichandran Novel/Kannethire Thondrinaal.pdf",
+      "coverUrl": "./covers/52717608d1a6.jpg",
+      "sizeBytes": 22050751,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "7e6236a19ea6",
+      "title": "Kannilae Iruppathenna",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kannilae Iruppathenna by Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/Kannilae Iruppathenna by Ramani Chandran.pdf",
+      "coverUrl": "./covers/7e6236a19ea6.jpg",
+      "sizeBytes": 1847087,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "fb2e07a4a917",
+      "title": "Kannin Mani Pondravale",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kannin Mani Pondravale.pdf",
+      "relativePath": "Ramanichandran Novel/Kannin Mani Pondravale.pdf",
+      "coverUrl": "./covers/fb2e07a4a917.jpg",
+      "sizeBytes": 13840738,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "afe21d27f5e6",
+      "title": "Kannum Kannum Kalanthu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kannum Kannum Kalanthu By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Kannum Kannum Kalanthu By Ramanichandran.pdf",
+      "coverUrl": "./covers/afe21d27f5e6.jpg",
+      "sizeBytes": 1625268,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "41564153de29",
+      "title": "Kathirukiren Rajakumara",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kathirukiren Rajakumara.pdf",
+      "relativePath": "Ramanichandran Novel/Kathirukiren Rajakumara.pdf",
+      "coverUrl": "./covers/41564153de29.jpg",
+      "sizeBytes": 14687976,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "3c60eadfa828",
+      "title": "Kodiku Kai Barama",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kodiku Kai Barama By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Kodiku Kai Barama By Ramanichandran.pdf",
+      "coverUrl": "./covers/3c60eadfa828.jpg",
+      "sizeBytes": 18251853,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "2f5a94f4fa45",
+      "title": "Kudiiruka Nee Vara Vendum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Kudiiruka Nee Vara Vendum By Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/Kudiiruka Nee Vara Vendum By Ramani Chandran.pdf",
+      "coverUrl": "./covers/2f5a94f4fa45.jpg",
+      "sizeBytes": 1583988,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "c0319096c191",
+      "title": "Lavanya",
+      "author": "Ramanichandran Novel",
+      "fileName": "Lavanya.pdf",
+      "relativePath": "Ramanichandran Novel/Lavanya.pdf",
+      "coverUrl": "./covers/c0319096c191.jpg",
+      "sizeBytes": 11313761,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "54eb48996800",
+      "title": "Maalai Mayanguhindra Neram",
+      "author": "Ramanichandran Novel",
+      "fileName": "Maalai Mayanguhindra Neram.pdf",
+      "relativePath": "Ramanichandran Novel/Maalai Mayanguhindra Neram.pdf",
+      "coverUrl": "./covers/54eb48996800.jpg",
+      "sizeBytes": 7452878,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "b4d1620fd400",
+      "title": "Maane Maane Maane",
+      "author": "Ramanichandran Novel",
+      "fileName": "Maane Maane Maane.pdf",
+      "relativePath": "Ramanichandran Novel/Maane Maane Maane.pdf",
+      "coverUrl": "./covers/b4d1620fd400.jpg",
+      "sizeBytes": 8017948,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "ba33f4130430",
+      "title": "Maayamellaam Naanariven",
+      "author": "Ramanichandran Novel",
+      "fileName": "Maayamellaam Naanariven By Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/Maayamellaam Naanariven By Ramani Chandran.pdf",
+      "coverUrl": "./covers/ba33f4130430.jpg",
+      "sizeBytes": 1307850,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "12877bb38444",
+      "title": "Manam Urugiduthey Thangame!",
+      "author": "Ramanichandran Novel",
+      "fileName": "Manam Urugiduthey Thangame! By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Manam Urugiduthey Thangame! By Ramanichandran.pdf",
+      "coverUrl": "./covers/12877bb38444.jpg",
+      "sizeBytes": 1541176,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "15da39ef6276",
+      "title": "Manathin Varthai Puriyatho",
+      "author": "Ramanichandran Novel",
+      "fileName": "Manathin Varthai Puriyatho.pdf",
+      "relativePath": "Ramanichandran Novel/Manathin Varthai Puriyatho.pdf",
+      "coverUrl": "./covers/15da39ef6276.jpg",
+      "sizeBytes": 22969172,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "591978178468",
+      "title": "Mayangugiral Oru Maadhu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Mayangugiral Oru Maadhu.pdf",
+      "relativePath": "Ramanichandran Novel/Mayangugiral Oru Maadhu.pdf",
+      "coverUrl": "./covers/591978178468.jpg",
+      "sizeBytes": 12538129,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "3d67bf69e0d8",
+      "title": "Mella Thiranthathu Kathavu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Mella Thiranthathu Kathavu By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Mella Thiranthathu Kathavu By Ramanichandran.pdf",
+      "coverUrl": "./covers/3d67bf69e0d8.jpg",
+      "sizeBytes": 16834074,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "c68c1595f300",
+      "title": "Mudhal Mudhalaga Partha Pothu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Mudhal Mudhalaga Partha Pothu.pdf",
+      "relativePath": "Ramanichandran Novel/Mudhal Mudhalaga Partha Pothu.pdf",
+      "coverUrl": "./covers/c68c1595f300.jpg",
+      "sizeBytes": 19700835,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "bba736790c8f",
+      "title": "Naal Nalla Naal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Naal Nalla Naal.pdf",
+      "relativePath": "Ramanichandran Novel/Naal Nalla Naal.pdf",
+      "coverUrl": "./covers/bba736790c8f.jpg",
+      "sizeBytes": 34354324,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "d3833c6bac85",
+      "title": "Naan Enbathum Nee Enbathum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Naan Enbathum Nee Enbathum.pdf",
+      "relativePath": "Ramanichandran Novel/Naan Enbathum Nee Enbathum.pdf",
+      "coverUrl": "./covers/d3833c6bac85.jpg",
+      "sizeBytes": 21916912,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "66401141d425",
+      "title": "Naan Kandedutha Pon Malare",
+      "author": "Ramanichandran Novel",
+      "fileName": "Naan Kandedutha Pon Malare.pdf",
+      "relativePath": "Ramanichandran Novel/Naan Kandedutha Pon Malare.pdf",
+      "coverUrl": "./covers/66401141d425.jpg",
+      "sizeBytes": 17926865,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "0b9b67988952",
+      "title": "Nandhini",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nandhini.pdf",
+      "relativePath": "Ramanichandran Novel/Nandhini.pdf",
+      "coverUrl": "./covers/0b9b67988952.jpg",
+      "sizeBytes": 11212248,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "26e68263c5f2",
+      "title": "Nathaswara Osayile",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nathaswara Osayile.pdf",
+      "relativePath": "Ramanichandran Novel/Nathaswara Osayile.pdf",
+      "coverUrl": "./covers/26e68263c5f2.jpg",
+      "sizeBytes": 5325995,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "34bcf9b4576d",
+      "title": "Nayagan Vanthanadi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nayagan Vanthanadi By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Nayagan Vanthanadi By Ramanichandran.pdf",
+      "coverUrl": "./covers/34bcf9b4576d.jpg",
+      "sizeBytes": 1645498,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "31b1c0ff0cc4",
+      "title": "Nee Thane Pon Vasantham",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nee Thane Pon Vasantham.pdf",
+      "relativePath": "Ramanichandran Novel/Nee Thane Pon Vasantham.pdf",
+      "coverUrl": "./covers/31b1c0ff0cc4.jpg",
+      "sizeBytes": 11080520,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "11a5bb5240bb",
+      "title": "Nenjodu Nenjam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nenjodu Nenjam.pdf",
+      "relativePath": "Ramanichandran Novel/Nenjodu Nenjam.pdf",
+      "coverUrl": "./covers/11a5bb5240bb.jpg",
+      "sizeBytes": 4584189,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "f4eb4f7ba235",
+      "title": "NesaMugam Marakalamo",
+      "author": "Ramanichandran Novel",
+      "fileName": "NesaMugam Marakalamo.pdf",
+      "relativePath": "Ramanichandran Novel/NesaMugam Marakalamo.pdf",
+      "coverUrl": "./covers/f4eb4f7ba235.jpg",
+      "sizeBytes": 29915539,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "39009406aeda",
+      "title": "Nesam Marakkavillai Nenjam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nesam Marakkavillai Nenjam.pdf",
+      "relativePath": "Ramanichandran Novel/Nesam Marakkavillai Nenjam.pdf",
+      "coverUrl": "./covers/39009406aeda.jpg",
+      "sizeBytes": 9703872,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "e442f7ebb9f9",
+      "title": "Nila Kayum Neram",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nila Kayum Neram.pdf",
+      "relativePath": "Ramanichandran Novel/Nila Kayum Neram.pdf",
+      "coverUrl": "./covers/e442f7ebb9f9.jpg",
+      "sizeBytes": 32753209,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "37c96970fa74",
+      "title": "Nilavodu Vaanmugil",
+      "author": "Ramanichandran Novel",
+      "fileName": "Nilavodu Vaanmugil.pdf",
+      "relativePath": "Ramanichandran Novel/Nilavodu Vaanmugil.pdf",
+      "coverUrl": "./covers/37c96970fa74.jpg",
+      "sizeBytes": 9598798,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "cf929f74d885",
+      "title": "Ninaivu Nallathu Vendum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ninaivu Nallathu Vendum.pdf",
+      "relativePath": "Ramanichandran Novel/Ninaivu Nallathu Vendum.pdf",
+      "coverUrl": "./covers/cf929f74d885.jpg",
+      "sizeBytes": 52559044,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "f243d9f582d9",
+      "title": "Ondru Serntha anbu Maruma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ondru Serntha anbu Maruma.pdf",
+      "relativePath": "Ramanichandran Novel/Ondru Serntha anbu Maruma.pdf",
+      "coverUrl": "./covers/f243d9f582d9.jpg",
+      "sizeBytes": 8271930,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "4d870012896b",
+      "title": "Ondrupatta Ullangal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ondrupatta Ullangal.pdf",
+      "relativePath": "Ramanichandran Novel/Ondrupatta Ullangal.pdf",
+      "coverUrl": "./covers/4d870012896b.jpg",
+      "sizeBytes": 17047663,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "205ba00fb84f",
+      "title": "Or Uravu Thanthaai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Or Uravu Thanthaai By RamaniChandran.pdf",
+      "relativePath": "Ramanichandran Novel/Or Uravu Thanthaai By RamaniChandran.pdf",
+      "coverUrl": "./covers/205ba00fb84f.jpg",
+      "sizeBytes": 1504726,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "daf4c59285bc",
+      "title": "Oru Kalyanathin Kathai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Oru Kalyanathin Kathai.pdf",
+      "relativePath": "Ramanichandran Novel/Oru Kalyanathin Kathai.pdf",
+      "coverUrl": "./covers/daf4c59285bc.jpg",
+      "sizeBytes": 12649350,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "06367c83db31",
+      "title": "Oru Malar",
+      "author": "Ramanichandran Novel",
+      "fileName": "Oru Malar.pdf",
+      "relativePath": "Ramanichandran Novel/Oru Malar.pdf",
+      "coverUrl": "./covers/06367c83db31.jpg",
+      "sizeBytes": 27354234,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "1abc5843cd1e",
+      "title": "Oruvaralla Irvuar Endru Theriyuma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Oruvaralla Irvuar Endru Theriyuma.pdf",
+      "relativePath": "Ramanichandran Novel/Oruvaralla Irvuar Endru Theriyuma.pdf",
+      "coverUrl": "./covers/1abc5843cd1e.jpg",
+      "sizeBytes": 30706221,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "c74ebcda474b",
+      "title": "Paal Nila",
+      "author": "Ramanichandran Novel",
+      "fileName": "Paal Nila.pdf",
+      "relativePath": "Ramanichandran Novel/Paal Nila.pdf",
+      "coverUrl": "./covers/c74ebcda474b.jpg",
+      "sizeBytes": 20191368,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "3391f7afdd23",
+      "title": "Paalai Pasungiliye",
+      "author": "Ramanichandran Novel",
+      "fileName": "Paalai Pasungiliye.pdf",
+      "relativePath": "Ramanichandran Novel/Paalai Pasungiliye.pdf",
+      "coverUrl": "./covers/3391f7afdd23.jpg",
+      "sizeBytes": 32898443,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "b8adc0decc58",
+      "title": "Pakkathil Oru Pathinippen",
+      "author": "Ramanichandran Novel",
+      "fileName": "Pakkathil Oru Pathinippen.pdf",
+      "relativePath": "Ramanichandran Novel/Pakkathil Oru Pathinippen.pdf",
+      "coverUrl": "./covers/b8adc0decc58.jpg",
+      "sizeBytes": 3581530,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "f95f002f7feb",
+      "title": "Parkum Vizhi nan unnakku",
+      "author": "Ramanichandran Novel",
+      "fileName": "Parkum Vizhi nan unnakku.pdf",
+      "relativePath": "Ramanichandran Novel/Parkum Vizhi nan unnakku.pdf",
+      "coverUrl": "./covers/f95f002f7feb.jpg",
+      "sizeBytes": 18003133,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "996f0da68c4c",
+      "title": "Partha Idathil Ellam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Partha Idathil Ellam.pdf",
+      "relativePath": "Ramanichandran Novel/Partha Idathil Ellam.pdf",
+      "coverUrl": "./covers/996f0da68c4c.jpg",
+      "sizeBytes": 16229690,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "7461146f8747",
+      "title": "Pesum Porchithirame",
+      "author": "Ramanichandran Novel",
+      "fileName": "Pesum Porchithirame.pdf",
+      "relativePath": "Ramanichandran Novel/Pesum Porchithirame.pdf",
+      "coverUrl": "./covers/7461146f8747.jpg",
+      "sizeBytes": 27886917,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "eba6f1278ba1",
+      "title": "Poluthu Vidikira Velaiyile",
+      "author": "Ramanichandran Novel",
+      "fileName": "Poluthu Vidikira Velaiyile By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Poluthu Vidikira Velaiyile By Ramanichandran.pdf",
+      "coverUrl": "./covers/eba6f1278ba1.jpg",
+      "sizeBytes": 6014465,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "37c350975942",
+      "title": "Pon Magal Vanthaal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Pon Magal Vanthaal.pdf",
+      "relativePath": "Ramanichandran Novel/Pon Magal Vanthaal.pdf",
+      "coverUrl": "./covers/37c350975942.jpg",
+      "sizeBytes": 12230975,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "33bb3962f489",
+      "title": "Pon Manai Thedi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Pon Manai Thedi.pdf",
+      "relativePath": "Ramanichandran Novel/Pon Manai Thedi.pdf",
+      "coverUrl": "./covers/33bb3962f489.jpg",
+      "sizeBytes": 5160397,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "d17c190848a9",
+      "title": "Pongattum Inba Uravu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Pongattum Inba Uravu.pdf",
+      "relativePath": "Ramanichandran Novel/Pongattum Inba Uravu.pdf",
+      "coverUrl": "./covers/d17c190848a9.jpg",
+      "sizeBytes": 44575441,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "3ebc8cc8233c",
+      "title": "Poongaattru Thriumbuma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Poongaattru Thriumbuma.pdf",
+      "relativePath": "Ramanichandran Novel/Poongaattru Thriumbuma.pdf",
+      "coverUrl": "./covers/3ebc8cc8233c.jpg",
+      "sizeBytes": 29137103,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "8ae78bff465a",
+      "title": "Poongatru",
+      "author": "Ramanichandran Novel",
+      "fileName": "Poongatru.pdf",
+      "relativePath": "Ramanichandran Novel/Poongatru.pdf",
+      "coverUrl": "./covers/8ae78bff465a.jpg",
+      "sizeBytes": 26483315,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "0b1c7cca1886",
+      "title": "Pozuthu Vidigira vellaiyelle",
+      "author": "Ramanichandran Novel",
+      "fileName": "Pozuthu Vidigira vellaiyelle.pdf",
+      "relativePath": "Ramanichandran Novel/Pozuthu Vidigira vellaiyelle.pdf",
+      "coverUrl": "./covers/0b1c7cca1886.jpg",
+      "sizeBytes": 6014465,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "aee6c484630e",
+      "title": "Punagaiyil puthuulagam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Punagaiyil puthuulagam.pdf",
+      "relativePath": "Ramanichandran Novel/Punagaiyil puthuulagam.pdf",
+      "coverUrl": "./covers/aee6c484630e.jpg",
+      "sizeBytes": 11897790,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "604cf1bc4118",
+      "title": "Puthu Vairam Naan Unakku",
+      "author": "Ramanichandran Novel",
+      "fileName": "Puthu Vairam Naan Unakku.pdf",
+      "relativePath": "Ramanichandran Novel/Puthu Vairam Naan Unakku.pdf",
+      "coverUrl": "./covers/604cf1bc4118.jpg",
+      "sizeBytes": 24789539,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "0179c5ef664a",
+      "title": "Raman Thediya Seethai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Raman Thediya Seethai.pdf",
+      "relativePath": "Ramanichandran Novel/Raman Thediya Seethai.pdf",
+      "coverUrl": "./covers/0179c5ef664a.jpg",
+      "sizeBytes": 16726919,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "82abb8fd8867",
+      "title": "Sivappu Roja",
+      "author": "Ramanichandran Novel",
+      "fileName": "Sivappu Roja.pdf",
+      "relativePath": "Ramanichandran Novel/Sivappu Roja.pdf",
+      "coverUrl": "./covers/82abb8fd8867.jpg",
+      "sizeBytes": 7198612,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "1bed30f7d9f9",
+      "title": "Solai Malare Kaalai Kathire",
+      "author": "Ramanichandran Novel",
+      "fileName": "Solai Malare Kaalai Kathire.pdf",
+      "relativePath": "Ramanichandran Novel/Solai Malare Kaalai Kathire.pdf",
+      "coverUrl": "./covers/1bed30f7d9f9.jpg",
+      "sizeBytes": 21529669,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "5aad314e24c9",
+      "title": "Sonnal Puriyuma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Sonnal Puriyuma.pdf",
+      "relativePath": "Ramanichandran Novel/Sonnal Puriyuma.pdf",
+      "coverUrl": "./covers/5aad314e24c9.jpg",
+      "sizeBytes": 14743268,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "1382a9cceed7",
+      "title": "Sontham Ennalum Thodar Kathaithan",
+      "author": "Ramanichandran Novel",
+      "fileName": "Sontham Ennalum Thodar Kathaithan.pdf",
+      "relativePath": "Ramanichandran Novel/Sontham Ennalum Thodar Kathaithan.pdf",
+      "coverUrl": "./covers/1382a9cceed7.jpg",
+      "sizeBytes": 14664737,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "884a58d68a01",
+      "title": "Sorgathai Kandenadi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Sorgathai Kandenadi By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Sorgathai Kandenadi By Ramanichandran.pdf",
+      "coverUrl": "./covers/884a58d68a01.jpg",
+      "sizeBytes": 1817197,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "ff3130506a04",
+      "title": "Sundari Neeyum",
+      "author": "Ramanichandran Novel",
+      "fileName": "Sundari Neeyum By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Sundari Neeyum By Ramanichandran.pdf",
+      "coverUrl": "./covers/ff3130506a04.jpg",
+      "sizeBytes": 34722071,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "7778d92fbae0",
+      "title": "Thandhu Vitten Ennai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thandhu Vitten Ennai By Lakshmi Prabha.pdf",
+      "relativePath": "Ramanichandran Novel/Thandhu Vitten Ennai By Lakshmi Prabha.pdf",
+      "coverUrl": "./covers/7778d92fbae0.jpg",
+      "sizeBytes": 5088094,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "dae7bde0b293",
+      "title": "Thaneerile Thamaraippoo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thaneerile Thamaraippoo.pdf",
+      "relativePath": "Ramanichandran Novel/Thaneerile Thamaraippoo.pdf",
+      "coverUrl": "./covers/dae7bde0b293.jpg",
+      "sizeBytes": 32598653,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "d8b1b53ebbee",
+      "title": "Thanjamadainthapin Kaividalamo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thanjamadainthapin Kaividalamo By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Thanjamadainthapin Kaividalamo By Ramanichandran.pdf",
+      "coverUrl": "./covers/d8b1b53ebbee.jpg",
+      "sizeBytes": 1600516,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "5b68bf2330bb",
+      "title": "Tharangini",
+      "author": "Ramanichandran Novel",
+      "fileName": "Tharangini.pdf",
+      "relativePath": "Ramanichandran Novel/Tharangini.pdf",
+      "coverUrl": "./covers/5b68bf2330bb.jpg",
+      "sizeBytes": 11399493,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "b2824fdb5ded",
+      "title": "Thavam Pannidavillaiyadi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thavam Pannidavillaiyadi.pdf",
+      "relativePath": "Ramanichandran Novel/Thavam Pannidavillaiyadi.pdf",
+      "coverUrl": "./covers/b2824fdb5ded.jpg",
+      "sizeBytes": 30464295,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "790580140f27",
+      "title": "Thedinen Vanthathu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thedinen Vanthathu.pdf",
+      "relativePath": "Ramanichandran Novel/Thedinen Vanthathu.pdf",
+      "coverUrl": "./covers/790580140f27.jpg",
+      "sizeBytes": 11085860,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "71258d003ecb",
+      "title": "Theekkul Viralai Vaithen",
+      "author": "Ramanichandran Novel",
+      "fileName": "Theekkul Viralai Vaithen.pdf",
+      "relativePath": "Ramanichandran Novel/Theekkul Viralai Vaithen.pdf",
+      "coverUrl": "./covers/71258d003ecb.jpg",
+      "sizeBytes": 12697391,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "9b682c5bd3e5",
+      "title": "Thikku Theriyatha Kaatill",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thikku Theriyatha Kaatill.pdf",
+      "relativePath": "Ramanichandran Novel/Thikku Theriyatha Kaatill.pdf",
+      "coverUrl": "./covers/9b682c5bd3e5.jpg",
+      "sizeBytes": 2701978,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "4217b4ca3729",
+      "title": "Thodukodugal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Thodukodugal.pdf",
+      "relativePath": "Ramanichandran Novel/Thodukodugal.pdf",
+      "coverUrl": "./covers/4217b4ca3729.jpg",
+      "sizeBytes": 9243341,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "a4d66adb01c2",
+      "title": "Ullam Endrum Unathallavo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ullam Endrum Unathallavo By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Ullam Endrum Unathallavo By Ramanichandran.pdf",
+      "coverUrl": "./covers/a4d66adb01c2.jpg",
+      "sizeBytes": 1333111,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "bcc1028b280a",
+      "title": "Ullam Engira Koyilile",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ullam Engira Koyilile By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Ullam Engira Koyilile By Ramanichandran.pdf",
+      "coverUrl": "./covers/bcc1028b280a.jpg",
+      "sizeBytes": 1390362,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "bf57504042a5",
+      "title": "Ullam Kollai Poguthey",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ullam Kollai Poguthey.pdf",
+      "relativePath": "Ramanichandran Novel/Ullam Kollai Poguthey.pdf",
+      "coverUrl": "./covers/bf57504042a5.jpg",
+      "sizeBytes": 18899820,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "bf262a7b829c",
+      "title": "Ullam Marakuthilai Unnai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Ullam Marakuthilai Unnai.pdf",
+      "relativePath": "Ramanichandran Novel/Ullam Marakuthilai Unnai.pdf",
+      "coverUrl": "./covers/bf262a7b829c.jpg",
+      "sizeBytes": 18016892,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "abc655c81990",
+      "title": "UllamathiUnnai Vaithen",
+      "author": "Ramanichandran Novel",
+      "fileName": "UllamathiUnnai Vaithen.pdf",
+      "relativePath": "Ramanichandran Novel/UllamathiUnnai Vaithen.pdf",
+      "coverUrl": "./covers/abc655c81990.jpg",
+      "sizeBytes": 44386492,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "e3c3afd547d8",
+      "title": "Umnaiyai Thavira Verillai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Umnaiyai Thavira Verillai.pdf",
+      "relativePath": "Ramanichandran Novel/Umnaiyai Thavira Verillai.pdf",
+      "coverUrl": "./covers/e3c3afd547d8.jpg",
+      "sizeBytes": 23384220,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "5c5522487eda",
+      "title": "Un Mugam Kandenadi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Un Mugam Kandenadi.pdf",
+      "relativePath": "Ramanichandran Novel/Un Mugam Kandenadi.pdf",
+      "coverUrl": "./covers/5c5522487eda.jpg",
+      "sizeBytes": 11442412,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "e8687db0d053",
+      "title": "Unmai Arivayo Vannamalare",
+      "author": "Ramanichandran Novel",
+      "fileName": "Unmai Arivayo Vannamalare.pdf",
+      "relativePath": "Ramanichandran Novel/Unmai Arivayo Vannamalare.pdf",
+      "coverUrl": "./covers/e8687db0d053.jpg",
+      "sizeBytes": 11050030,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "202e4d57d5f9",
+      "title": "Unmai Kadhal Maripoguma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Unmai Kadhal Maripoguma.pdf",
+      "relativePath": "Ramanichandran Novel/Unmai Kadhal Maripoguma.pdf",
+      "coverUrl": "./covers/202e4d57d5f9.jpg",
+      "sizeBytes": 10531322,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "45ef48b0c8ea",
+      "title": "Unnai Naan Santhithen",
+      "author": "Ramanichandran Novel",
+      "fileName": "Unnai Naan Santhithen.pdf",
+      "relativePath": "Ramanichandran Novel/Unnai Naan Santhithen.pdf",
+      "coverUrl": "./covers/45ef48b0c8ea.jpg",
+      "sizeBytes": 4184985,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "74dd31da40e0",
+      "title": "Unnai Thazhuvidilo Kannamma",
+      "author": "Ramanichandran Novel",
+      "fileName": "Unnai Thazhuvidilo Kannamma.pdf",
+      "relativePath": "Ramanichandran Novel/Unnai Thazhuvidilo Kannamma.pdf",
+      "coverUrl": "./covers/74dd31da40e0.jpg",
+      "sizeBytes": 24963679,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "022cea69ea38",
+      "title": "Unnai Vidamatten Kanmaniye",
+      "author": "Ramanichandran Novel",
+      "fileName": "Unnai Vidamatten Kanmaniye By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Unnai Vidamatten Kanmaniye By Ramanichandran.pdf",
+      "coverUrl": "./covers/022cea69ea38.jpg",
+      "sizeBytes": 1362493,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "4469cfa345f6",
+      "title": "Urangatha Kanngal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Urangatha Kanngal.pdf",
+      "relativePath": "Ramanichandran Novel/Urangatha Kanngal.pdf",
+      "coverUrl": "./covers/4469cfa345f6.jpg",
+      "sizeBytes": 11925518,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "461199af4a49",
+      "title": "Uriyavale Ival Thirumagale",
+      "author": "Ramanichandran Novel",
+      "fileName": "Uriyavale Ival Thirumagale By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Uriyavale Ival Thirumagale By Ramanichandran.pdf",
+      "coverUrl": "./covers/461199af4a49.jpg",
+      "sizeBytes": 1760635,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "7e628b4d7235",
+      "title": "Uyiraai Irukka Varuvaaya",
+      "author": "Ramanichandran Novel",
+      "fileName": "Uyiraai Irukka Varuvaaya.pdf",
+      "relativePath": "Ramanichandran Novel/Uyiraai Irukka Varuvaaya.pdf",
+      "coverUrl": "./covers/7e628b4d7235.jpg",
+      "sizeBytes": 26749266,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "222975415548",
+      "title": "Uyiril Kalantha Urave",
+      "author": "Ramanichandran Novel",
+      "fileName": "Uyiril Kalantha Urave.pdf",
+      "relativePath": "Ramanichandran Novel/Uyiril Kalantha Urave.pdf",
+      "coverUrl": "./covers/222975415548.jpg",
+      "sizeBytes": 10396571,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "d2f97c041ee3",
+      "title": "VEEDU VANTHA VENNILAVU",
+      "author": "Ramanichandran Novel",
+      "fileName": "VEEDU VANTHA VENNILAVU.pdf",
+      "relativePath": "Ramanichandran Novel/VEEDU VANTHA VENNILAVU.pdf",
+      "coverUrl": "./covers/d2f97c041ee3.jpg",
+      "sizeBytes": 10957663,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "1db8f6b1f491",
+      "title": "Vaani",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vaani By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vaani By Ramanichandran.pdf",
+      "coverUrl": "./covers/1db8f6b1f491.jpg",
+      "sizeBytes": 6483238,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "1867907c98ad",
+      "title": "Vaazhvenbathu Unnoduthan",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vaazhvenbathu Unnoduthan.pdf",
+      "relativePath": "Ramanichandran Novel/Vaazhvenbathu Unnoduthan.pdf",
+      "coverUrl": "./covers/1867907c98ad.jpg",
+      "sizeBytes": 19944085,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "ed8eea8eea10",
+      "title": "Vaer Ena Naniruppen",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vaer Ena Naniruppen By Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vaer Ena Naniruppen By Ramani Chandran.pdf",
+      "coverUrl": "./covers/ed8eea8eea10.jpg",
+      "sizeBytes": 1458342,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "3cb7f82eb6b8",
+      "title": "Vaigai Perugi Varumo",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vaigai Perugi Varumo.pdf",
+      "relativePath": "Ramanichandran Novel/Vaigai Perugi Varumo.pdf",
+      "coverUrl": "./covers/3cb7f82eb6b8.jpg",
+      "sizeBytes": 35092211,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "f65307a77d9f",
+      "title": "Vaira Malar",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vaira Malar.pdf",
+      "relativePath": "Ramanichandran Novel/Vaira Malar.pdf",
+      "coverUrl": "./covers/f65307a77d9f.jpg",
+      "sizeBytes": 29065852,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "d08c079504f7",
+      "title": "Valai Osai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Valai Osai.pdf",
+      "relativePath": "Ramanichandran Novel/Valai Osai.pdf",
+      "coverUrl": "./covers/d08c079504f7.jpg",
+      "sizeBytes": 14570456,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "4ff24e28e794",
+      "title": "Vallamai Thanthuvidu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vallamai Thanthuvidu.pdf",
+      "relativePath": "Ramanichandran Novel/Vallamai Thanthuvidu.pdf",
+      "coverUrl": "./covers/4ff24e28e794.jpg",
+      "sizeBytes": 31560319,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "797247325826",
+      "title": "Vanthu Pogum Megam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vanthu Pogum Megam By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vanthu Pogum Megam By Ramanichandran.pdf",
+      "coverUrl": "./covers/797247325826.jpg",
+      "sizeBytes": 6867096,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "c0437563a024",
+      "title": "Vazhum Muraimaiyadi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vazhum Muraimaiyadi By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vazhum Muraimaiyadi By Ramanichandran.pdf",
+      "coverUrl": "./covers/c0437563a024.jpg",
+      "sizeBytes": 6738796,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "2a3c5f7dd5eb",
+      "title": "Vazvu En Pakkam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vazvu En Pakkam.pdf",
+      "relativePath": "Ramanichandran Novel/Vazvu En Pakkam.pdf",
+      "coverUrl": "./covers/2a3c5f7dd5eb.jpg",
+      "sizeBytes": 9121671,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "162915fd20f2",
+      "title": "Velai Vantha Pothu",
+      "author": "Ramanichandran Novel",
+      "fileName": "Velai Vantha Pothu.pdf",
+      "relativePath": "Ramanichandran Novel/Velai Vantha Pothu.pdf",
+      "coverUrl": "./covers/162915fd20f2.jpg",
+      "sizeBytes": 38439843,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "5a4d846b36e9",
+      "title": "Venmaiyil Ethanai Nirangal",
+      "author": "Ramanichandran Novel",
+      "fileName": "Venmaiyil Ethanai Nirangal.pdf",
+      "relativePath": "Ramanichandran Novel/Venmaiyil Ethanai Nirangal.pdf",
+      "coverUrl": "./covers/5a4d846b36e9.jpg",
+      "sizeBytes": 31823608,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "3ffc49581cbf",
+      "title": "Vennilave Varuvayoa",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vennilave Varuvayoa By Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vennilave Varuvayoa By Ramani Chandran.pdf",
+      "coverUrl": "./covers/3ffc49581cbf.jpg",
+      "sizeBytes": 1267731,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "8faa929c0695",
+      "title": "Vennilavu Nee Enakku",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vennilavu Nee Enakku.pdf",
+      "relativePath": "Ramanichandran Novel/Vennilavu Nee Enakku.pdf",
+      "coverUrl": "./covers/8faa929c0695.jpg",
+      "sizeBytes": 26764129,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "7309c5b9927f",
+      "title": "Vennilavu Suduvathenna",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vennilavu Suduvathenna.pdf",
+      "relativePath": "Ramanichandran Novel/Vennilavu Suduvathenna.pdf",
+      "coverUrl": "./covers/7309c5b9927f.jpg",
+      "sizeBytes": 2636102,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "71a2008d594b",
+      "title": "Vidiyalai Thedi",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vidiyalai Thedi.pdf",
+      "relativePath": "Ramanichandran Novel/Vidiyalai Thedi.pdf",
+      "coverUrl": "./covers/71a2008d594b.jpg",
+      "sizeBytes": 11468729,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "adf428180fec",
+      "title": "Vidiyalai Thedum Boopalam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vidiyalai Thedum Boopalam.pdf",
+      "relativePath": "Ramanichandran Novel/Vidiyalai Thedum Boopalam.pdf",
+      "coverUrl": "./covers/adf428180fec.jpg",
+      "sizeBytes": 14204083,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "342c6ca2fc38",
+      "title": "Vidiyalaith Theadum Poobalam",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vidiyalaith Theadum Poobalam By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vidiyalaith Theadum Poobalam By Ramanichandran.pdf",
+      "coverUrl": "./covers/342c6ca2fc38.jpg",
+      "sizeBytes": 14204083,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "5e474390fbed",
+      "title": "Vittuviduveno Vanna Malare",
+      "author": "Ramanichandran Novel",
+      "fileName": "Vittuviduveno Vanna Malare By Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/Vittuviduveno Vanna Malare By Ramani Chandran.pdf",
+      "coverUrl": "./covers/5e474390fbed.jpg",
+      "sizeBytes": 1491313,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "8565079883dc",
+      "title": "Yarukku Malai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Yarukku Malai.pdf",
+      "relativePath": "Ramanichandran Novel/Yarukku Malai.pdf",
+      "coverUrl": "./covers/8565079883dc.jpg",
+      "sizeBytes": 6265342,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "cbe0e207214d",
+      "title": "Yetram Puriya Vanthai",
+      "author": "Ramanichandran Novel",
+      "fileName": "Yetram Puriya Vanthai By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/Yetram Puriya Vanthai By Ramanichandran.pdf",
+      "coverUrl": "./covers/cbe0e207214d.jpg",
+      "sizeBytes": 606571,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "aec758c068cf",
+      "title": "idu oru udhayam",
+      "author": "Ramanichandran Novel",
+      "fileName": "idu oru udhayam.pdf",
+      "relativePath": "Ramanichandran Novel/idu oru udhayam.pdf",
+      "coverUrl": "./covers/aec758c068cf.jpg",
+      "sizeBytes": 3782524,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "b255238e3215",
+      "title": "kadhal vaibogame",
+      "author": "Ramanichandran Novel",
+      "fileName": "kadhal vaibogame.pdf",
+      "relativePath": "Ramanichandran Novel/kadhal vaibogame.pdf",
+      "coverUrl": "./covers/b255238e3215.jpg",
+      "sizeBytes": 15382792,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "ab4533a60c11",
+      "title": "sungam Tharum Sonthangale",
+      "author": "Ramanichandran Novel",
+      "fileName": "sungam Tharum Sonthangale.pdf",
+      "relativePath": "Ramanichandran Novel/sungam Tharum Sonthangale.pdf",
+      "coverUrl": "./covers/ab4533a60c11.jpg",
+      "sizeBytes": 21336730,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "fb731cd6bf5b",
+      "title": "thendral Veesi Vara Vendum",
+      "author": "Ramanichandran Novel",
+      "fileName": "thendral Veesi Vara Vendum.pdf",
+      "relativePath": "Ramanichandran Novel/thendral Veesi Vara Vendum.pdf",
+      "coverUrl": "./covers/fb731cd6bf5b.jpg",
+      "sizeBytes": 23441495,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "81084ed5dd5f",
+      "title": "thooya Sudar Vaanoliye",
+      "author": "Ramanichandran Novel",
+      "fileName": "thooya Sudar Vaanoliye.pdf",
+      "relativePath": "Ramanichandran Novel/thooya Sudar Vaanoliye.pdf",
+      "coverUrl": "./covers/81084ed5dd5f.jpg",
+      "sizeBytes": 6003076,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "f880a2d29168",
+      "title": "vasantha malli",
+      "author": "Ramanichandran Novel",
+      "fileName": "vasantha malli by Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/vasantha malli by Ramani Chandran.pdf",
+      "coverUrl": "./covers/f880a2d29168.jpg",
+      "sizeBytes": 3514907,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "fb6efba5b2fb",
+      "title": "நான் கண்டெடுத்த பொன்மலரே",
+      "author": "Ramanichandran Novel",
+      "fileName": "நான் கண்டெடுத்த பொன்மலரே By Ramanichandran.pdf",
+      "relativePath": "Ramanichandran Novel/நான் கண்டெடுத்த பொன்மலரே By Ramanichandran.pdf",
+      "coverUrl": "./covers/fb6efba5b2fb.jpg",
+      "sizeBytes": 1571764,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "cdc36c10faf6",
+      "title": "முதல் முதலாகப் பார்த்தபோது",
+      "author": "Ramanichandran Novel",
+      "fileName": "முதல் முதலாகப் பார்த்தபோது By Ramani Chandran.pdf",
+      "relativePath": "Ramanichandran Novel/முதல் முதலாகப் பார்த்தபோது By Ramani Chandran.pdf",
+      "coverUrl": "./covers/cdc36c10faf6.jpg",
+      "sizeBytes": 1353237,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "523c9336d42c",
+      "title": "47 Natkal",
+      "author": "Sivasankari",
+      "fileName": "47 Natkal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/47 Natkal By Sivasankari.pdf",
+      "coverUrl": "./covers/523c9336d42c.jpg",
+      "sizeBytes": 10846211,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "1b95b0230fa1",
+      "title": "Adimaadugal",
+      "author": "Sivasankari",
+      "fileName": "Adimaadugal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Adimaadugal By Sivasankari.pdf",
+      "coverUrl": "./covers/1b95b0230fa1.jpg",
+      "sizeBytes": 11610024,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "8961f6484604",
+      "title": "Amma Pillai",
+      "author": "Sivasankari",
+      "fileName": "Amma Pillai By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Amma Pillai By Sivasankari.pdf",
+      "coverUrl": "./covers/8961f6484604.jpg",
+      "sizeBytes": 8191799,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "1b959d46bdf0",
+      "title": "Amma Please Enakkaga",
+      "author": "Sivasankari",
+      "fileName": "Amma Please Enakkaga By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Amma Please Enakkaga By Sivasankari.pdf",
+      "coverUrl": "./covers/1b959d46bdf0.jpg",
+      "sizeBytes": 10724161,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "e1d041b5bbbe",
+      "title": "Athu Sari Appuram",
+      "author": "Sivasankari",
+      "fileName": "Athu Sari Appuram By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Athu Sari Appuram By Sivasankari.pdf",
+      "coverUrl": "./covers/e1d041b5bbbe.jpg",
+      "sizeBytes": 36673844,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "b90ca13f73bf",
+      "title": "Chinna Noolkanda Nammai Siraipaduthuvathu",
+      "author": "Sivasankari",
+      "fileName": "Chinna Noolkanda Nammai Siraipaduthuvathu By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Chinna Noolkanda Nammai Siraipaduthuvathu By Sivasankari.pdf",
+      "coverUrl": "./covers/b90ca13f73bf.jpg",
+      "sizeBytes": 22008410,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "d9127814afdf",
+      "title": "Etharkaga",
+      "author": "Sivasankari",
+      "fileName": "Etharkaga By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Etharkaga By Sivasankari.pdf",
+      "coverUrl": "./covers/d9127814afdf.jpg",
+      "sizeBytes": 28871985,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "714878d60869",
+      "title": "Ini",
+      "author": "Sivasankari",
+      "fileName": "Ini By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Ini By Sivasankari.pdf",
+      "coverUrl": "./covers/714878d60869.jpg",
+      "sizeBytes": 7052559,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "1e8756cb5031",
+      "title": "Innoru Karanam",
+      "author": "Sivasankari",
+      "fileName": "Innoru Karanam By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Innoru Karanam By Sivasankari.pdf",
+      "coverUrl": "./covers/1e8756cb5031.jpg",
+      "sizeBytes": 11133891,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "68e16fb6ccbf",
+      "title": "Ivargalum Avargalum",
+      "author": "Sivasankari",
+      "fileName": "Ivargalum Avargalum By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Ivargalum Avargalum By Sivasankari.pdf",
+      "coverUrl": "./covers/68e16fb6ccbf.jpg",
+      "sizeBytes": 4973203,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "5dc098fa817b",
+      "title": "Kaalaan",
+      "author": "Sivasankari",
+      "fileName": "Kaalaan By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kaalaan By Sivasankari.pdf",
+      "coverUrl": "./covers/5dc098fa817b.jpg",
+      "sizeBytes": 19057332,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "9cabf7abcf3b",
+      "title": "Kan Ketta Pin",
+      "author": "Sivasankari",
+      "fileName": "Kan Ketta Pin By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kan Ketta Pin By Sivasankari.pdf",
+      "coverUrl": "./covers/9cabf7abcf3b.jpg",
+      "sizeBytes": 2348329,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "37f652bd8128",
+      "title": "Kappal Paravai",
+      "author": "Sivasankari",
+      "fileName": "Kappal Paravai By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kappal Paravai By Sivasankari.pdf",
+      "coverUrl": "./covers/37f652bd8128.jpg",
+      "sizeBytes": 12259233,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "a32309f20e0e",
+      "title": "Karunai Kolai",
+      "author": "Sivasankari",
+      "fileName": "Karunai Kolai By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Karunai Kolai By Sivasankari.pdf",
+      "coverUrl": "./covers/a32309f20e0e.jpg",
+      "sizeBytes": 9990416,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "f59ea442c416",
+      "title": "Kathirukiren",
+      "author": "Sivasankari",
+      "fileName": "Kathirukiren By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kathirukiren By Sivasankari.pdf",
+      "coverUrl": "./covers/f59ea442c416.jpg",
+      "sizeBytes": 10281104,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "ba140f2c9e91",
+      "title": "Katrulla Pothe",
+      "author": "Sivasankari",
+      "fileName": "Katrulla Pothe By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Katrulla Pothe By Sivasankari.pdf",
+      "coverUrl": "./covers/ba140f2c9e91.jpg",
+      "sizeBytes": 2318859,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "09ae4c870a56",
+      "title": "Kinatru Thavalaikal",
+      "author": "Sivasankari",
+      "fileName": "Kinatru Thavalaikal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kinatru Thavalaikal By Sivasankari.pdf",
+      "coverUrl": "./covers/09ae4c870a56.jpg",
+      "sizeBytes": 7024163,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "4852d0ede891",
+      "title": "Kozhaigall",
+      "author": "Sivasankari",
+      "fileName": "Kozhaigall By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kozhaigall By Sivasankari.pdf",
+      "coverUrl": "./covers/4852d0ede891.jpg",
+      "sizeBytes": 20000220,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "f31aa646c228",
+      "title": "Kuru Navalkal 2",
+      "author": "Sivasankari",
+      "fileName": "Kuru Navalkal 2 By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kuru Navalkal 2 By Sivasankari.pdf",
+      "coverUrl": "./covers/f31aa646c228.jpg",
+      "sizeBytes": 5957512,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "13025708fe50",
+      "title": "Kutty",
+      "author": "Sivasankari",
+      "fileName": "Kutty By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Kutty By Sivasankari.pdf",
+      "coverUrl": "./covers/13025708fe50.jpg",
+      "sizeBytes": 4401894,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "826cd724ffb1",
+      "title": "Malayin Adutha Pakkam",
+      "author": "Sivasankari",
+      "fileName": "Malayin Adutha Pakkam By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Malayin Adutha Pakkam By Sivasankari.pdf",
+      "coverUrl": "./covers/826cd724ffb1.jpg",
+      "sizeBytes": 7228569,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "1af2137b309c",
+      "title": "Mella Mella",
+      "author": "Sivasankari",
+      "fileName": "Mella Mella By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Mella Mella By Sivasankari.pdf",
+      "coverUrl": "./covers/1af2137b309c.jpg",
+      "sizeBytes": 9786466,
+      "spineColor": "#5C4B51"
+    },
+    {
+      "id": "4ba69e9d3b78",
+      "title": "Naan Naanaga",
+      "author": "Sivasankari",
+      "fileName": "Naan Naanaga By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Naan Naanaga By Sivasankari.pdf",
+      "coverUrl": "./covers/4ba69e9d3b78.jpg",
+      "sizeBytes": 4594869,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "ea6371b7689b",
+      "title": "Nandu",
+      "author": "Sivasankari",
+      "fileName": "Nandu By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Nandu By Sivasankari.pdf",
+      "coverUrl": "./covers/ea6371b7689b.jpg",
+      "sizeBytes": 15183752,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "44abc1a6860e",
+      "title": "Nappasai",
+      "author": "Sivasankari",
+      "fileName": "Nappasai By Sivasankarii.pdf",
+      "relativePath": "Sivasankari/Nappasai By Sivasankarii.pdf",
+      "coverUrl": "./covers/44abc1a6860e.jpg",
+      "sizeBytes": 5379142,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "324b1c1ea73c",
+      "title": "Nathiyin Vegathodu",
+      "author": "Sivasankari",
+      "fileName": "Nathiyin Vegathodu By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Nathiyin Vegathodu By Sivasankari.pdf",
+      "coverUrl": "./covers/324b1c1ea73c.jpg",
+      "sizeBytes": 6096973,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "4bc70a3a66f3",
+      "title": "Nerunji Mull",
+      "author": "Sivasankari",
+      "fileName": "Nerunji Mull By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Nerunji Mull By Sivasankari.pdf",
+      "coverUrl": "./covers/4bc70a3a66f3.jpg",
+      "sizeBytes": 54713051,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "5466a81884cf",
+      "title": "Nool Eni",
+      "author": "Sivasankari",
+      "fileName": "Nool Eni By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Nool Eni By Sivasankari.pdf",
+      "coverUrl": "./covers/5466a81884cf.jpg",
+      "sizeBytes": 17866092,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "bfd10905b96e",
+      "title": "Oru Manithanin Kathai",
+      "author": "Sivasankari",
+      "fileName": "Oru Manithanin Kathai By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Oru Manithanin Kathai By Sivasankari.pdf",
+      "coverUrl": "./covers/bfd10905b96e.jpg",
+      "sizeBytes": 14333425,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "25bb4b7e983c",
+      "title": "Overdose",
+      "author": "Sivasankari",
+      "fileName": "Overdose By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Overdose By Sivasankari.pdf",
+      "coverUrl": "./covers/25bb4b7e983c.jpg",
+      "sizeBytes": 3490746,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "3dfe3023438b",
+      "title": "Palangal",
+      "author": "Sivasankari",
+      "fileName": "Palangal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Palangal By Sivasankari.pdf",
+      "coverUrl": "./covers/3dfe3023438b.jpg",
+      "sizeBytes": 60349968,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "caaebfda71e0",
+      "title": "Pattam Poochiyum Thookamum",
+      "author": "Sivasankari",
+      "fileName": "Pattam Poochiyum Thookamum By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Pattam Poochiyum Thookamum By Sivasankari.pdf",
+      "coverUrl": "./covers/caaebfda71e0.jpg",
+      "sizeBytes": 7595642,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "09b5c1d3233f",
+      "title": "Poga Poga",
+      "author": "Sivasankari",
+      "fileName": "Poga Poga By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Poga Poga By Sivasankari.pdf",
+      "coverUrl": "./covers/09b5c1d3233f.jpg",
+      "sizeBytes": 11836000,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "0ad40fc3be86",
+      "title": "Poi",
+      "author": "Sivasankari",
+      "fileName": "Poi By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Poi By Sivasankari.pdf",
+      "coverUrl": "./covers/0ad40fc3be86.jpg",
+      "sizeBytes": 3564608,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "380698e2c9ed",
+      "title": "Pull Thadukki Bayilvan Kal",
+      "author": "Sivasankari",
+      "fileName": "Pull Thadukki Bayilvan Kal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Pull Thadukki Bayilvan Kal By Sivasankari.pdf",
+      "coverUrl": "./covers/380698e2c9ed.jpg",
+      "sizeBytes": 8030985,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "6b0a2daed8f2",
+      "title": "Ratchasargal",
+      "author": "Sivasankari",
+      "fileName": "Ratchasargal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Ratchasargal By Sivasankari.pdf",
+      "coverUrl": "./covers/6b0a2daed8f2.jpg",
+      "sizeBytes": 293921,
+      "spineColor": "#3B4D6B"
+    },
+    {
+      "id": "b2e9fecb875a",
+      "title": "Siddhar Padalkal - Sivavakkiyar",
+      "author": "Sivasankari",
+      "fileName": "Siddhar Padalkal - Sivavakkiyar.pdf",
+      "relativePath": "Sivasankari/Siddhar Padalkal - Sivavakkiyar.pdf",
+      "coverUrl": "./covers/b2e9fecb875a.jpg",
+      "sizeBytes": 136873,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "bf359015f009",
+      "title": "Siddhar Padalkal Collection -03",
+      "author": "Sivasankari",
+      "fileName": "Siddhar Padalkal Collection -03.pdf",
+      "relativePath": "Sivasankari/Siddhar Padalkal Collection -03.pdf",
+      "coverUrl": "./covers/bf359015f009.jpg",
+      "sizeBytes": 83789,
+      "spineColor": "#3D5A58"
+    },
+    {
+      "id": "fb40a1b2c2e6",
+      "title": "Sura Meengal",
+      "author": "Sivasankari",
+      "fileName": "Sura Meengal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Sura Meengal By Sivasankari.pdf",
+      "coverUrl": "./covers/fb40a1b2c2e6.jpg",
+      "sizeBytes": 3775879,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "00be84e37e0f",
+      "title": "Sutta Mann",
+      "author": "Sivasankari",
+      "fileName": "Sutta Mann By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Sutta Mann By Sivasankari.pdf",
+      "coverUrl": "./covers/00be84e37e0f.jpg",
+      "sizeBytes": 22918379,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "8593388d59e8",
+      "title": "Thaan Than Sugam",
+      "author": "Sivasankari",
+      "fileName": "Thaan Than Sugam By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Thaan Than Sugam By Sivasankari.pdf",
+      "coverUrl": "./covers/8593388d59e8.jpg",
+      "sizeBytes": 7478799,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "0cc242de94c0",
+      "title": "Thappu Kanakku",
+      "author": "Sivasankari",
+      "fileName": "Thappu Kanakku By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Thappu Kanakku By Sivasankari.pdf",
+      "coverUrl": "./covers/0cc242de94c0.jpg",
+      "sizeBytes": 4092123,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "faed7af80a4b",
+      "title": "Thavam",
+      "author": "Sivasankari",
+      "fileName": "Thavam By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Thavam By Sivasankari.pdf",
+      "coverUrl": "./covers/faed7af80a4b.jpg",
+      "sizeBytes": 6356773,
+      "spineColor": "#2C3E50"
+    },
+    {
+      "id": "636e5b0f98b9",
+      "title": "Thiruveni Sangamam",
+      "author": "Sivasankari",
+      "fileName": "Thiruveni Sangamam By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Thiruveni Sangamam By Sivasankari.pdf",
+      "coverUrl": "./covers/636e5b0f98b9.jpg",
+      "sizeBytes": 5899903,
+      "spineColor": "#4A5D4E"
+    },
+    {
+      "id": "9e03dc98a477",
+      "title": "Trunk call",
+      "author": "Sivasankari",
+      "fileName": "Trunk call By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Trunk call By Sivasankari.pdf",
+      "coverUrl": "./covers/9e03dc98a477.jpg",
+      "sizeBytes": 8809772,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "897c52deb375",
+      "title": "Uratha Sindhanai",
+      "author": "Sivasankari",
+      "fileName": "Uratha Sindhanai By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Uratha Sindhanai By Sivasankari.pdf",
+      "coverUrl": "./covers/897c52deb375.jpg",
+      "sizeBytes": 14214105,
+      "spineColor": "#9E5B40"
+    },
+    {
+      "id": "33eb187e3708",
+      "title": "Verillatha Marangal",
+      "author": "Sivasankari",
+      "fileName": "Verillatha Marangal By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Verillatha Marangal By Sivasankari.pdf",
+      "coverUrl": "./covers/33eb187e3708.jpg",
+      "sizeBytes": 5703939,
+      "spineColor": "#2F4F4F"
+    },
+    {
+      "id": "96fa8ff0430f",
+      "title": "Yen",
+      "author": "Sivasankari",
+      "fileName": "Yen By Sivasankari.pdf",
+      "relativePath": "Sivasankari/Yen By Sivasankari.pdf",
+      "coverUrl": "./covers/96fa8ff0430f.jpg",
+      "sizeBytes": 2387389,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "9e419225c361",
+      "title": "ஓவர் டோஸ்",
+      "author": "Sivasankari",
+      "fileName": "ஓவர் டோஸ் By Sivasankari.pdf",
+      "relativePath": "Sivasankari/ஓவர் டோஸ் By Sivasankari.pdf",
+      "coverUrl": "./covers/9e419225c361.jpg",
+      "sizeBytes": 7727362,
+      "spineColor": "#8C6239"
+    },
+    {
+      "id": "49bb8280fc0e",
+      "title": "Kudisai",
+      "author": "Vidya Subramaniam",
+      "fileName": "Kudisai.pdf",
+      "relativePath": "Vidya Subramaniam/Kudisai.pdf",
+      "coverUrl": "./covers/49bb8280fc0e.jpg",
+      "sizeBytes": 382441,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "e1e16e824343",
+      "title": "Varuvaal Kathal Devathai",
+      "author": "Vidya Subramaniam",
+      "fileName": "Varuvaal Kathal Devathai by Vidya Subramaniam.pdf",
+      "relativePath": "Vidya Subramaniam/Varuvaal Kathal Devathai by Vidya Subramaniam.pdf",
+      "coverUrl": "./covers/e1e16e824343.jpg",
+      "sizeBytes": 19738981,
+      "spineColor": "#6B3A5B"
+    },
+    {
+      "id": "0762d7074d02",
+      "title": "Varuvaal, Kaadhal Devathai",
+      "author": "Vidya Subramaniam",
+      "fileName": "Varuvaal, Kaadhal Devathai By Vidya Subramaniam.pdf",
+      "relativePath": "Vidya Subramaniam/Varuvaal, Kaadhal Devathai By Vidya Subramaniam.pdf",
+      "coverUrl": "./covers/0762d7074d02.jpg",
+      "sizeBytes": 19738981,
+      "spineColor": "#8B3A3A"
+    },
+    {
+      "id": "17335b2826af",
+      "title": "விட்டில்பூச்சிகள்",
+      "author": "Vidya Subramaniam",
+      "fileName": "விட்டில்பூச்சிகள் By Vidya Subramaniam.pdf",
+      "relativePath": "Vidya Subramaniam/விட்டில்பூச்சிகள் By Vidya Subramaniam.pdf",
+      "coverUrl": "./covers/17335b2826af.jpg",
+      "sizeBytes": 22585323,
+      "spineColor": "#3D5A58"
+    }
+  ]
+}
