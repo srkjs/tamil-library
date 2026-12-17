@@ -33,7 +33,7 @@ export const BookCard: React.FC<BookCardProps> = ({
       role="button"
       tabIndex={0}
       onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
+        if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
           e.preventDefault();
           onOpen(book);
         }
@@ -77,7 +77,7 @@ export const BookCard: React.FC<BookCardProps> = ({
             type="button"
             onClick={(e) => onToggleSave(book.id, e)}
             title={isSaved ? 'Remove from My Shelf' : 'Add to My Shelf'}
-            className={`p-1.5 rounded-full backdrop-blur-sm shadow transition-opacity ${
+            className={`book-save p-1.5 rounded-full backdrop-blur-sm shadow transition-opacity ${
               isSaved
                 ? 'bg-[#a3483b] text-white opacity-100'
                 : 'bg-black/55 text-white opacity-0 group-hover:opacity-100'

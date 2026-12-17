@@ -10,7 +10,7 @@ const SAVED_BOOKS_KEY = 'noolagam_saved_books_v1';
 const GITHUB_CONFIG_KEY = 'noolagam_github_config_v1';
 
 export const DEFAULT_GITHUB_CONFIG: GitHubConfig = {
-  mode: import.meta.env.DEV ? 'local' : 'github',
+  mode: 'github',
   owner: 'srkjs',
   repo: 'tamil-books',
   branch: 'main',
@@ -42,7 +42,8 @@ export function getPdfUrl(book: Book, config: GitHubConfig): string {
   }
 
   const base = config.basePath ? `${config.basePath.replace(/^\/|\/$/g, '')}/` : '';
-  return `https://raw.githubusercontent.com/${config.owner}/${config.repo}/${config.branch}/${base}${encodedPath}`;
+  // The collection uses Git LFS: raw.githubusercontent.com returns pointer text.
+  return `https://media.githubusercontent.com/media/${encodeURIComponent(config.owner)}/${encodeURIComponent(config.repo)}/${encodeURIComponent(config.branch)}/${base}${encodedPath}`;
 }
 
 // --- IndexedDB for PDF Binary Caching ---
@@ -78,9 +79,10 @@ export async function saveCachedPdf(bookId: string, data: ArrayBuffer): Promise<
   const db = await openDb();
   await new Promise<void>((resolve, reject) => {
     const tx = db.transaction(STORE_NAME, 'readwrite');
-    const req = tx.objectStore(STORE_NAME).put(data, bookId);
-    req.onsuccess = () => resolve();
-    req.onerror = () => reject(req.error);
+    tx.objectStore(STORE_NAME).put(data, bookId);
+    tx.oncomplete = () => { db.close(); resolve(); };
+    tx.onerror = () => { db.close(); reject(tx.error); };
+    tx.onabort = () => { db.close(); reject(tx.error || new Error('Cache write aborted')); };
   });
 }
 
@@ -88,9 +90,10 @@ export async function removeCachedPdf(bookId: string): Promise<void> {
   const db = await openDb();
   await new Promise<void>((resolve, reject) => {
     const tx = db.transaction(STORE_NAME, 'readwrite');
-    const req = tx.objectStore(STORE_NAME).delete(bookId);
-    req.onsuccess = () => resolve();
-    req.onerror = () => reject(req.error);
+    tx.objectStore(STORE_NAME).delete(bookId);
+    tx.oncomplete = () => { db.close(); resolve(); };
+    tx.onerror = () => { db.close(); reject(tx.error); };
+    tx.onabort = () => { db.close(); reject(tx.error || new Error('Cache removal aborted')); };
   });
 }
 

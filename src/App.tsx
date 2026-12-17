@@ -1,319 +1,89 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import {
-  BookOpen,
-  Bookmark,
-  CheckCircle2,
-  Library,
-  Search,
-  Settings,
-  Sparkles,
-  X,
-} from 'lucide-react';
+import React, { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { BookOpen, Bookmark, CheckCircle2, Library, Search, Settings, X, ArrowUpRight, Shuffle } from 'lucide-react';
 import type { Book, GitHubConfig, ReadingProgress } from './types';
-import {
-  getAllProgress,
-  getCachedBookIds,
-  getGitHubConfig,
-  getSavedBookIds,
-  saveGitHubConfig,
-  toggleSavedBook,
-} from './utils/storage';
+import { getAllProgress, getCachedBookIds, getGitHubConfig, getSavedBookIds, saveGitHubConfig, toggleSavedBook } from './utils/storage';
 import { AuthorShelf } from './components/AuthorShelf';
-import { PdfReader } from './components/PdfReader';
+const PdfReader = lazy(() => import('./components/PdfReader').then(module => ({ default: module.PdfReader })));
 import { SettingsModal } from './components/SettingsModal';
+import './App.css';
 
 type FilterTab = 'all' | 'saved' | 'cached';
-
 export function App() {
   const [books, setBooks] = useState<Book[]>([]);
   const [loading, setLoading] = useState(true);
+  const [catalogError, setCatalogError] = useState(false);
   const [search, setSearch] = useState('');
+  const [author, setAuthor] = useState('all');
   const [activeTab, setActiveTab] = useState<FilterTab>('all');
-
-  const [progressMap, setProgressMap] = useState<Record<string, ReadingProgress>>(() =>
-    getAllProgress()
-  );
-  const [savedIds, setSavedIds] = useState<Set<string>>(() => new Set(getSavedBookIds()));
+  const [progressMap, setProgressMap] = useState<Record<string, ReadingProgress>>(getAllProgress);
+  const [savedIds, setSavedIds] = useState(() => new Set(getSavedBookIds()));
   const [cachedIds, setCachedIds] = useState<Set<string>>(new Set());
-
   const [activeBook, setActiveBook] = useState<Book | null>(null);
-  const [githubConfig, setGithubConfig] = useState<GitHubConfig>(() => getGitHubConfig());
+  const [githubConfig, setGithubConfig] = useState<GitHubConfig>(getGitHubConfig);
   const [showSettings, setShowSettings] = useState(false);
-
   useEffect(() => {
-    fetch('./catalog.json')
-      .then((res) => res.json())
-      .then((data) => {
-        setBooks(data.books || []);
-        setLoading(false);
-      })
-      .catch(() => setLoading(false));
-
-    getCachedBookIds().then((ids) => setCachedIds(new Set(ids)));
+    const controller = new AbortController();
+    fetch('./catalog.json', { signal: controller.signal }).then(res => {
+      if (!res.ok) throw new Error('Catalog unavailable');
+      return res.json();
+    }).then(data => { setBooks(data.books || []); setLoading(false); }).catch(error => {
+      if (error.name !== 'AbortError') { setCatalogError(true); setLoading(false); }
+    });
+    getCachedBookIds().then(ids => setCachedIds(new Set(ids)));
+    return () => controller.abort();
   }, []);
-
-  const handleToggleSave = (bookId: string, e: React.MouseEvent) => {
-    e.stopPropagation();
-    const next = toggleSavedBook(bookId);
-    setSavedIds(new Set(next));
+  const handleToggleSave = (id: string, e: React.MouseEvent) => {
+    e.stopPropagation(); setSavedIds(new Set(toggleSavedBook(id)));
   };
-
-  const handleCacheChange = (bookId: string, cached: boolean) => {
-    setCachedIds((prev) => {
-      const next = new Set(prev);
-      if (cached) next.add(bookId);
-      else next.delete(bookId);
-      return next;
-    });
-  };
-
-  const handleProgressChange = (bookId: string, page: number, total: number) => {
-    setProgressMap((prev) => ({
-      ...prev,
-      [bookId]: { bookId, lastPage: page, totalPages: total, updatedAt: Date.now() },
-    }));
-  };
-
-  const filteredBooks = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    return books.filter((b) => {
-      if (activeTab === 'saved' && !savedIds.has(b.id)) return false;
-      if (activeTab === 'cached' && !cachedIds.has(b.id)) return false;
-      if (!q) return true;
-      return b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q);
-    });
-  }, [books, search, activeTab, savedIds, cachedIds]);
-
-  const continueReadingBooks = useMemo(() => {
-    return books
-      .filter((b) => progressMap[b.id] && progressMap[b.id].lastPage > 0)
-      .sort((a, b) => progressMap[b.id].updatedAt - progressMap[a.id].updatedAt);
-  }, [books, progressMap]);
-
-  const authorGroups = useMemo(() => {
-    const map = new Map<string, Book[]>();
-    for (const book of filteredBooks) {
-      const list = map.get(book.author) || [];
-      list.push(book);
-      map.set(book.author, list);
-    }
-    return Array.from(map.entries()).sort((a, b) => b[1].length - a[1].length);
-  }, [filteredBooks]);
-
-  const heroBook = continueReadingBooks[0] || books[0] || null;
-
-  return (
-    <div className="min-h-screen flex flex-col">
-      {/* Sticky Header */}
-      <header className="sticky top-0 z-30 bg-[#fbf8f3]/90 backdrop-blur-md border-b border-[#1f1a17]/10">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 shrink-0">
-            <div className="w-9 h-9 rounded-lg bg-[#a3483b] text-white flex items-center justify-center shadow-sm">
-              <Library className="w-5 h-5" />
-            </div>
-            <div>
-              <h1 className="font-serif-editorial text-lg sm:text-xl font-bold leading-none text-[#1f1a17]">
-                Noolagam
-              </h1>
-              <p className="text-[10px] uppercase tracking-widest text-[#8c7f74] mt-0.5">
-                Tamil Literary Shelf
-              </p>
-            </div>
-          </div>
-
-          {/* Search */}
-          <div className="flex-1 max-w-md relative">
-            <Search className="w-4 h-4 text-[#8c7f74] absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search books or authors..."
-              className="w-full pl-9 pr-8 py-2 rounded-full bg-[#f4ede2] border border-[#1f1a17]/10 text-sm text-[#1f1a17] placeholder:text-[#8c7f74] focus:outline-none focus:ring-2 focus:ring-[#a3483b]/30"
-            />
-            {search && (
-              <button
-                type="button"
-                onClick={() => setSearch('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-[#8c7f74] hover:text-[#1f1a17]"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            )}
-          </div>
-
-          {/* Filter Pills + Settings */}
-          <div className="flex items-center gap-1.5">
-            <div className="hidden md:flex items-center bg-[#f4ede2] p-1 rounded-full border border-[#1f1a17]/10">
-              <button
-                type="button"
-                onClick={() => setActiveTab('all')}
-                className={`px-3 py-1 rounded-full text-xs font-medium transition ${
-                  activeTab === 'all' ? 'bg-[#1f1a17] text-white' : 'text-[#5e534b] hover:text-[#1f1a17]'
-                }`}
-              >
-                All ({books.length})
-              </button>
-              <button
-                type="button"
-                onClick={() => setActiveTab('saved')}
-                className={`px-3 py-1 rounded-full text-xs font-medium transition flex items-center gap-1 ${
-                  activeTab === 'saved' ? 'bg-[#1f1a17] text-white' : 'text-[#5e534b] hover:text-[#1f1a17]'
-                }`}
-              >
-                <Bookmark className="w-3 h-3" />
-                My Shelf ({savedIds.size})
-              </button>
-              <button
-                type="button"
-                onClick={() => setActiveTab('cached')}
-                className={`px-3 py-1 rounded-full text-xs font-medium transition flex items-center gap-1 ${
-                  activeTab === 'cached' ? 'bg-[#1f1a17] text-white' : 'text-[#5e534b] hover:text-[#1f1a17]'
-                }`}
-              >
-                <CheckCircle2 className="w-3 h-3" />
-                Offline ({cachedIds.size})
-              </button>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setShowSettings(true)}
-              title="PDF Source Settings"
-              className="p-2 rounded-full hover:bg-[#f4ede2] text-[#5e534b] transition"
-            >
-              <Settings className="w-5 h-5" />
-            </button>
-          </div>
+  const handleCacheChange = useCallback((id: string, cached: boolean) => {
+    setCachedIds(prev => { const next = new Set(prev); if (cached) next.add(id); else next.delete(id); return next; });
+  }, []);
+  const handleProgressChange = useCallback((id: string, page: number, total: number) => {
+    setProgressMap(prev => ({ ...prev, [id]: { bookId: id, lastPage: page, totalPages: total, updatedAt: Date.now() } }));
+  }, []);
+  const closeReader = useCallback(() => setActiveBook(null), []);
+  const authors = useMemo(() => [...new Set(books.map(b => b.author))], [books]);
+  const filteredBooks = useMemo(() => books.filter(b =>
+    (activeTab !== 'saved' || savedIds.has(b.id)) && (activeTab !== 'cached' || cachedIds.has(b.id)) &&
+    (author === 'all' || b.author === author) && `${b.title} ${b.author}`.toLocaleLowerCase().includes(search.trim().toLocaleLowerCase())
+  ), [books, activeTab, savedIds, cachedIds, author, search]);
+  const continueReading = useMemo(() => books.filter(b => progressMap[b.id]?.lastPage > 0 && progressMap[b.id].lastPage < progressMap[b.id].totalPages)
+    .sort((a,b) => progressMap[b.id].updatedAt - progressMap[a.id].updatedAt), [books, progressMap]);
+  const groups = useMemo(() => authors.map(name => [name, filteredBooks.filter(b => b.author === name)] as const).filter(([, items]) => items.length), [authors, filteredBooks]);
+  const heroBook = continueReading[0] || books[0];
+  const shelfProps = { progressMap, savedIds, cachedIds, onOpenBook: setActiveBook, onToggleSave: handleToggleSave };
+  return <div className="library-app">
+    <a className="skip-link" href="#collection">Skip to books</a>
+    <header className="library-header">
+      <a href="#" className="wordmark" onClick={() => { setActiveTab('all'); setSearch(''); setAuthor('all'); }}><Library /><span>Noolagam<small>நூலகம் · A home for Tamil stories</small></span></a>
+      <nav aria-label="Library views">
+        <button aria-current={activeTab === 'all' ? 'page' : undefined} onClick={() => setActiveTab('all')}>Explore</button>
+        <button aria-current={activeTab === 'saved' ? 'page' : undefined} onClick={() => setActiveTab('saved')}><Bookmark /> My shelf <span>{savedIds.size}</span></button>
+        <button aria-current={activeTab === 'cached' ? 'page' : undefined} onClick={() => setActiveTab('cached')}><CheckCircle2 /> Offline <span>{cachedIds.size}</span></button>
+      </nav>
+      <button className="icon-button" aria-label="PDF source settings" onClick={() => setShowSettings(true)}><Settings /></button>
+    </header>
+    <main>
+      {!search && activeTab === 'all' && author === 'all' && <section className="library-hero">
+        <div className="hero-copy"><p className="eyebrow">A little quiet. A good book.</p><h1>Stories to return to.<br /><em>A shelf to call yours.</em></h1><p className="hero-description">Rediscover the voices you love. A collection of Tamil books, always within reach.</p>
+          <div className="hero-actions"><button className="primary-button" disabled={!heroBook} onClick={() => heroBook && setActiveBook(heroBook)}><BookOpen />{continueReading.length ? 'Continue reading' : 'Start reading'}</button><a className="text-link" href="#collection">Explore the shelves <ArrowUpRight /></a></div>
+          <p className="collection-note">{books.length || '…'} books <span>·</span> {authors.length || '…'} authors <span>·</span> Countless worlds</p>
         </div>
-      </header>
-
-      {/* Main Content */}
-      <main className="flex-1 py-6 sm:py-8">
-        {/* Hero Spotlight */}
-        {heroBook && !search && activeTab === 'all' && (
-          <section className="max-w-[1440px] mx-auto px-4 sm:px-8 mb-10">
-            <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-[#2b211a] via-[#3c2d23] to-[#1f1814] text-[#fbf8f3] p-6 sm:p-10 shadow-xl flex flex-col sm:flex-row items-center gap-6 sm:gap-10">
-              <div
-                className="book-cover-frame w-36 sm:w-44 h-52 sm:h-64 rounded-r-md shrink-0 overflow-hidden"
-                style={{ backgroundColor: heroBook.spineColor }}
-              >
-                <img
-                  src={heroBook.coverUrl}
-                  alt={heroBook.title}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-              <div className="flex-1 text-center sm:text-left">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-[#e8c68e] text-xs font-medium mb-3">
-                  <Sparkles className="w-3.5 h-3.5" />
-                  {progressMap[heroBook.id] ? 'Continue Reading' : 'Featured on Your Shelf'}
-                </div>
-                <h2 className="font-serif-editorial text-2xl sm:text-4xl font-bold leading-tight mb-2">
-                  {heroBook.title}
-                </h2>
-                <p className="text-sm sm:text-base text-[#d9c7b2] mb-5">
-                  By <span className="font-semibold text-white">{heroBook.author}</span>
-                  {progressMap[heroBook.id] && (
-                    <span className="ml-2 text-xs opacity-80">
-                      • Page {progressMap[heroBook.id].lastPage} of{' '}
-                      {progressMap[heroBook.id].totalPages}
-                    </span>
-                  )}
-                </p>
-
-                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setActiveBook(heroBook)}
-                    className="px-6 py-2.5 rounded-full bg-[#a3483b] hover:bg-[#b85243] text-white font-medium text-sm flex items-center gap-2 shadow-lg transition"
-                  >
-                    <BookOpen className="w-4 h-4" />
-                    {progressMap[heroBook.id] ? 'Resume Reading' : 'Read Now'}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={(e) => handleToggleSave(heroBook.id, e)}
-                    className="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-medium text-sm flex items-center gap-2 transition"
-                  >
-                    <Bookmark
-                      className="w-4 h-4"
-                      fill={savedIds.has(heroBook.id) ? 'currentColor' : 'none'}
-                    />
-                    {savedIds.has(heroBook.id) ? 'On My Shelf' : 'Add to My Shelf'}
-                  </button>
-                </div>
-              </div>
-            </div>
-          </section>
-        )}
-
-        {loading ? (
-          <div className="text-center py-20 text-[#8c7f74]">Loading your library...</div>
-        ) : (
-          <>
-            {!search && activeTab === 'all' && continueReadingBooks.length > 0 && (
-              <AuthorShelf
-                title="Continue Reading"
-                subtitle="Pick up right where you left off"
-                books={continueReadingBooks}
-                progressMap={progressMap}
-                savedIds={savedIds}
-                cachedIds={cachedIds}
-                onOpenBook={setActiveBook}
-                onToggleSave={handleToggleSave}
-              />
-            )}
-
-            {authorGroups.length === 0 ? (
-              <div className="text-center py-20 text-[#8c7f74]">
-                No books match your current filter.
-              </div>
-            ) : (
-              authorGroups.map(([author, authorBooks]) => (
-                <AuthorShelf
-                  key={author}
-                  title={author}
-                  books={authorBooks}
-                  progressMap={progressMap}
-                  savedIds={savedIds}
-                  cachedIds={cachedIds}
-                  onOpenBook={setActiveBook}
-                  onToggleSave={handleToggleSave}
-                />
-              ))
-            )}
-          </>
-        )}
-      </main>
-
-      {/* PDF Reader Modal */}
-      {activeBook && (
-        <PdfReader
-          book={activeBook}
-          initialPage={progressMap[activeBook.id]?.lastPage || 1}
-          githubConfig={githubConfig}
-          isCached={cachedIds.has(activeBook.id)}
-          onCacheChange={handleCacheChange}
-          onProgressChange={handleProgressChange}
-          onClose={() => setActiveBook(null)}
-        />
-      )}
-
-      {/* Source Settings Modal */}
-      {showSettings && (
-        <SettingsModal
-          config={githubConfig}
-          onSave={(next) => {
-            setGithubConfig(next);
-            saveGitHubConfig(next);
-          }}
-          onClose={() => setShowSettings(false)}
-        />
-      )}
-    </div>
-  );
+        <div className="hero-still-life" aria-label="Books from the collection"><div className="portrait-frame"><span className="portrait-title" lang="ta">ஒரு புத்தகம்.<br />ஓராயிரம் உலகம்.</span><span className="portrait-caption">A book. A thousand worlds.</span></div><div className="hero-books">{[books[2], books[0], books[5]].filter(Boolean).map((book, i) => <button key={book.id} className={`hero-volume volume-${i}`} onClick={() => setActiveBook(book)} aria-label={`Read ${book.title}`}><img src={book.coverUrl} alt={book.title} /></button>)}</div><div className="hero-ledge" /></div>
+      </section>}
+      <section className="collection-bar" id="collection"><div><p className="eyebrow">Your next chapter</p><h2>{activeTab === 'saved' ? 'My shelf' : activeTab === 'cached' ? 'Ready for offline reading' : 'The collection'}<span>{filteredBooks.length} books</span></h2></div>
+        <div className="collection-tools"><label className="search-field"><Search /><input aria-label="Search books or authors" placeholder="Find a book or an author" value={search} onChange={e => setSearch(e.target.value)} />{search && <button aria-label="Clear search" onClick={() => setSearch('')}><X /></button>}</label><button className="icon-button" title="Open a random book" aria-label="Open a random book" disabled={!filteredBooks.length} onClick={() => setActiveBook(filteredBooks[Math.floor(Math.random() * filteredBooks.length)])}><Shuffle /></button></div>
+      </section>
+      <div className="author-filter" role="group" aria-label="Filter by author"><button aria-pressed={author === 'all'} onClick={() => setAuthor('all')}>All authors</button>{authors.map(name => <button key={name} aria-pressed={author === name} onClick={() => setAuthor(name)}>{name.replace(' Novel', '')}</button>)}</div>
+      {loading ? <p className="empty-state" role="status">Arranging your shelves…</p> : catalogError ? <div className="empty-state" role="alert"><h3>The library couldn’t be loaded</h3><p>Check your connection and reload to try again.</p><button className="primary-button" onClick={() => window.location.reload()}>Try again</button></div> : <>
+        {!search && activeTab === 'all' && author === 'all' && continueReading.length > 0 && <AuthorShelf title="Continue reading" subtitle="Right where you left off" books={continueReading} {...shelfProps} />}
+        {groups.map(([name, items], i) => <AuthorShelf key={name} title={name.replace(' Novel', '')} subtitle={`Shelf ${String(i + 1).padStart(2, '0')}`} books={items} {...shelfProps} />)}
+        {!groups.length && <div className="empty-state"><BookOpen /><h3>{search ? 'No books found' : activeTab === 'saved' ? 'Make this shelf your own' : 'Take a story with you'}</h3><p>{search ? 'Try a different title or author.' : activeTab === 'saved' ? 'Use the bookmark on any cover to save a book here.' : 'Open a book and choose Save offline to keep its PDF on this device.'}</p></div>}
+      </>}
+    </main>
+    <footer className="library-footer"><span>Noolagam <span lang="ta">/ நூலகம்</span></span><p>A quiet corner for Tamil literature.</p><a href="https://github.com/srkjs/tamil-books" target="_blank" rel="noreferrer">The book collection <ArrowUpRight /></a></footer>
+    {activeBook && <Suspense fallback={<div className="fixed inset-0 z-50 bg-[#f7f4ee] grid place-items-center" role="status">Opening reader…</div>}><PdfReader key={activeBook.id} book={activeBook} initialPage={progressMap[activeBook.id]?.lastPage || 1} githubConfig={githubConfig} isCached={cachedIds.has(activeBook.id)} onCacheChange={handleCacheChange} onProgressChange={handleProgressChange} onClose={closeReader} /></Suspense>}
+    {showSettings && <SettingsModal config={githubConfig} onSave={next => { setGithubConfig(next); saveGitHubConfig(next); }} onClose={() => setShowSettings(false)} />}
+  </div>;
 }
-
 export default App;

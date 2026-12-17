@@ -38,13 +38,13 @@ export const AuthorShelf: React.FC<AuthorShelfProps> = ({
   };
 
   return (
-    <section className="mb-10">
-      <div className="flex items-baseline justify-between mb-3 px-4 sm:px-8 max-w-[1440px] mx-auto">
+    <section className="author-shelf">
+      <div className="shelf-heading">
         <div className="flex items-baseline gap-3">
           <h2 className="font-serif-editorial text-xl sm:text-2xl font-bold text-[#1f1a17]">
             {title}
           </h2>
-          <span className="text-xs font-medium px-2 py-0.5 rounded-full bg-[#efe7da] text-[#5e534b]">
+          <span className="shelf-meta">
             {books.length} {books.length === 1 ? 'book' : 'books'}
           </span>
           {subtitle && (
@@ -52,7 +52,7 @@ export const AuthorShelf: React.FC<AuthorShelfProps> = ({
           )}
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="shelf-controls">
           <button
             type="button"
             onClick={() => scrollBy('left')}
@@ -72,7 +72,7 @@ export const AuthorShelf: React.FC<AuthorShelfProps> = ({
         </div>
       </div>
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-8">
+      <div className="shelf-frame">
         <div
           ref={scrollRef}
           className="shelf-scroll flex gap-4 sm:gap-5 overflow-x-auto pb-3 pt-2"
